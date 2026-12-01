@@ -302,3 +302,1298 @@ sqlite3.OperationalError: no such table: task_historyy
 2026-11-26 12:27:14,140 - INFO - app - Task Manager API started successfully
 2026-11-26 12:27:14,179 - INFO - app - Task Manager API started successfully
 2026-11-26 12:27:14,220 - INFO - app - Task Manager API started successfully
+2026-11-26 16:28:27,753 - INFO - app - Task Manager API started successfully
+2026-11-26 16:28:27,974 - INFO - app - Task Manager API started successfully
+2026-11-26 16:28:28,040 - INFO - app - Task Manager API started successfully
+2026-11-26 16:28:28,082 - INFO - app - Task Manager API started successfully
+2026-11-26 16:28:28,123 - INFO - app - Task Manager API started successfully
+2026-11-26 16:28:28,124 - INFO - services.task_service - Task creation requested
+2026-11-26 16:28:28,136 - INFO - services.task_service - Task creation successful
+2026-11-26 16:28:28,175 - INFO - app - Task Manager API started successfully
+2026-11-26 16:28:28,216 - INFO - app - Task Manager API started successfully
+2026-11-26 16:28:28,256 - INFO - app - Task Manager API started successfully
+2026-11-26 16:28:28,298 - INFO - app - Task Manager API started successfully
+2026-11-26 16:28:28,340 - INFO - app - Task Manager API started successfully
+2026-11-26 16:28:28,382 - INFO - app - Task Manager API started successfully
+2026-11-26 16:28:28,421 - INFO - app - Task Manager API started successfully
+2026-11-26 16:28:28,459 - INFO - app - Task Manager API started successfully
+2026-11-26 16:28:28,502 - INFO - app - Task Manager API started successfully
+2026-11-26 16:28:28,541 - INFO - app - Task Manager API started successfully
+2026-11-26 16:28:28,581 - INFO - app - Task Manager API started successfully
+2026-11-26 16:28:28,582 - ERROR - app - Unexpected application error
+Traceback (most recent call last):
+  File "F:\Python\Code\flask_fastapi_learning\venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "F:\Python\Code\flask_fastapi_learning\venv\Lib\site-packages\flask\app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "F:\Python\Code\flask_fastapi_learning\venv\Lib\site-packages\flask\app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Python\Code\flask_fastapi_learning\venv\Lib\site-packages\flask\ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "F:\Python\Code\flask_fastapi_learning\venv\Lib\site-packages\werkzeug\routing\map.py", line 624, in match
+    raise MethodNotAllowed(valid_methods=list(e.have_match_for)) from None
+werkzeug.exceptions.MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL.
+2026-11-27 11:59:55,105 - INFO - app - Task Manager API started successfully
+2026-11-27 11:59:55,327 - INFO - app - Task Manager API started successfully
+2026-11-27 11:59:55,399 - INFO - app - Task Manager API started successfully
+2026-11-27 11:59:55,443 - INFO - app - Task Manager API started successfully
+2026-11-27 11:59:55,490 - INFO - app - Task Manager API started successfully
+2026-11-27 11:59:55,491 - INFO - services.task_service - Task creation requested
+2026-11-27 11:59:55,503 - INFO - services.task_service - Task creation successful
+2026-11-27 11:59:55,546 - INFO - app - Task Manager API started successfully
+2026-11-27 11:59:55,587 - INFO - app - Task Manager API started successfully
+2026-11-27 11:59:55,625 - INFO - app - Task Manager API started successfully
+2026-11-27 11:59:55,671 - INFO - app - Task Manager API started successfully
+2026-11-27 11:59:55,711 - INFO - app - Task Manager API started successfully
+2026-11-27 11:59:55,756 - INFO - app - Task Manager API started successfully
+2026-11-27 11:59:55,796 - INFO - app - Task Manager API started successfully
+2026-11-27 11:59:55,841 - INFO - app - Task Manager API started successfully
+2026-11-27 11:59:55,897 - INFO - app - Task Manager API started successfully
+2026-11-27 11:59:55,943 - INFO - app - Task Manager API started successfully
+2026-11-27 11:59:55,991 - INFO - app - Task Manager API started successfully
+2026-11-27 12:01:13,531 - INFO - app - Task Manager API started successfully
+2026-11-27 12:01:13,666 - INFO - app - Task Manager API started successfully
+2026-11-27 12:01:13,713 - INFO - app - Task Manager API started successfully
+2026-11-27 12:01:13,754 - INFO - app - Task Manager API started successfully
+2026-11-27 12:01:13,793 - INFO - app - Task Manager API started successfully
+2026-11-27 12:01:13,794 - INFO - services.task_service - Task creation requested
+2026-11-27 12:01:13,810 - INFO - services.task_service - Task creation successful
+2026-11-27 12:01:13,851 - INFO - app - Task Manager API started successfully
+2026-11-27 12:01:13,889 - INFO - app - Task Manager API started successfully
+2026-11-27 12:01:13,935 - INFO - app - Task Manager API started successfully
+2026-11-27 12:01:13,975 - INFO - app - Task Manager API started successfully
+2026-11-27 12:01:14,012 - INFO - app - Task Manager API started successfully
+2026-11-27 12:01:14,053 - INFO - app - Task Manager API started successfully
+2026-11-27 12:01:14,097 - INFO - app - Task Manager API started successfully
+2026-11-27 12:01:14,138 - INFO - app - Task Manager API started successfully
+2026-11-27 12:01:14,188 - INFO - app - Task Manager API started successfully
+2026-11-27 12:01:14,271 - INFO - app - Task Manager API started successfully
+2026-11-27 12:01:14,315 - INFO - app - Task Manager API started successfully
+2026-11-27 12:03:39,516 - INFO - app - Task Manager API started successfully
+2026-11-27 12:03:39,666 - INFO - app - Task Manager API started successfully
+2026-11-27 12:03:39,727 - INFO - app - Task Manager API started successfully
+2026-11-27 12:03:39,788 - INFO - app - Task Manager API started successfully
+2026-11-27 12:03:39,833 - INFO - app - Task Manager API started successfully
+2026-11-27 12:03:39,834 - INFO - services.task_service - Task creation requested
+2026-11-27 12:03:39,849 - INFO - services.task_service - Task creation successful
+2026-11-27 12:03:39,894 - INFO - app - Task Manager API started successfully
+2026-11-27 12:03:39,937 - INFO - app - Task Manager API started successfully
+2026-11-27 12:03:39,982 - INFO - app - Task Manager API started successfully
+2026-11-27 12:03:40,032 - INFO - app - Task Manager API started successfully
+2026-11-27 12:03:40,075 - INFO - app - Task Manager API started successfully
+2026-11-27 12:03:40,118 - INFO - app - Task Manager API started successfully
+2026-11-27 12:03:40,163 - INFO - app - Task Manager API started successfully
+2026-11-27 12:03:40,209 - INFO - app - Task Manager API started successfully
+2026-11-27 12:03:40,260 - INFO - app - Task Manager API started successfully
+2026-11-27 12:03:40,301 - INFO - app - Task Manager API started successfully
+2026-11-27 12:03:40,346 - INFO - app - Task Manager API started successfully
+2026-11-27 12:11:10,354 - INFO - app - Task Manager API started successfully
+2026-11-27 12:11:10,496 - INFO - app - Task Manager API started successfully
+2026-11-27 12:11:10,547 - INFO - app - Task Manager API started successfully
+2026-11-27 12:11:10,590 - INFO - app - Task Manager API started successfully
+2026-11-27 12:11:10,635 - INFO - app - Task Manager API started successfully
+2026-11-27 12:11:10,636 - INFO - services.task_service - Task creation requested
+2026-11-27 12:11:10,650 - INFO - services.task_service - Task creation successful
+2026-11-27 12:11:10,696 - INFO - app - Task Manager API started successfully
+2026-11-27 12:11:10,746 - INFO - app - Task Manager API started successfully
+2026-11-27 12:11:10,788 - INFO - app - Task Manager API started successfully
+2026-11-27 12:11:10,833 - INFO - app - Task Manager API started successfully
+2026-11-27 12:11:10,879 - INFO - app - Task Manager API started successfully
+2026-11-27 12:11:10,921 - INFO - app - Task Manager API started successfully
+2026-11-27 12:11:10,972 - INFO - app - Task Manager API started successfully
+2026-11-27 12:11:11,019 - INFO - app - Task Manager API started successfully
+2026-11-27 12:11:11,064 - INFO - app - Task Manager API started successfully
+2026-11-27 12:11:11,112 - INFO - app - Task Manager API started successfully
+2026-11-27 12:11:11,154 - INFO - app - Task Manager API started successfully
+2026-11-27 12:19:25,477 - INFO - app - Task Manager API started successfully
+2026-11-27 12:19:25,628 - INFO - app - Task Manager API started successfully
+2026-11-27 12:19:25,685 - INFO - app - Task Manager API started successfully
+2026-11-27 12:19:25,731 - INFO - app - Task Manager API started successfully
+2026-11-27 12:19:25,775 - INFO - app - Task Manager API started successfully
+2026-11-27 12:19:25,776 - INFO - services.task_service - Task creation requested
+2026-11-27 12:19:25,790 - INFO - services.task_service - Task creation successful
+2026-11-27 12:19:25,831 - INFO - app - Task Manager API started successfully
+2026-11-27 12:19:25,874 - INFO - app - Task Manager API started successfully
+2026-11-27 12:19:25,914 - INFO - app - Task Manager API started successfully
+2026-11-27 12:19:25,957 - INFO - app - Task Manager API started successfully
+2026-11-27 12:19:25,999 - INFO - app - Task Manager API started successfully
+2026-11-27 12:19:26,039 - INFO - app - Task Manager API started successfully
+2026-11-27 12:19:26,083 - INFO - app - Task Manager API started successfully
+2026-11-27 12:19:26,124 - INFO - app - Task Manager API started successfully
+2026-11-27 12:19:26,165 - INFO - app - Task Manager API started successfully
+2026-11-27 12:19:26,211 - INFO - app - Task Manager API started successfully
+2026-11-27 12:19:26,257 - INFO - app - Task Manager API started successfully
+2026-11-27 12:19:26,323 - INFO - app - Task Manager API started successfully
+2026-11-27 12:19:26,324 - INFO - services.task_service - Task creation requested
+2026-11-27 12:19:26,338 - INFO - services.task_service - Task creation successful
+2026-11-27 12:19:55,681 - INFO - app - Task Manager API started successfully
+2026-11-27 12:19:55,821 - INFO - app - Task Manager API started successfully
+2026-11-27 12:19:55,872 - INFO - app - Task Manager API started successfully
+2026-11-27 12:19:55,918 - INFO - app - Task Manager API started successfully
+2026-11-27 12:19:55,962 - INFO - app - Task Manager API started successfully
+2026-11-27 12:19:55,963 - INFO - services.task_service - Task creation requested
+2026-11-27 12:19:55,976 - INFO - services.task_service - Task creation successful
+2026-11-27 12:19:56,021 - INFO - app - Task Manager API started successfully
+2026-11-27 12:19:56,060 - INFO - app - Task Manager API started successfully
+2026-11-27 12:19:56,101 - INFO - app - Task Manager API started successfully
+2026-11-27 12:19:56,146 - INFO - app - Task Manager API started successfully
+2026-11-27 12:19:56,189 - INFO - app - Task Manager API started successfully
+2026-11-27 12:19:56,239 - INFO - app - Task Manager API started successfully
+2026-11-27 12:19:56,281 - INFO - app - Task Manager API started successfully
+2026-11-27 12:19:56,327 - INFO - app - Task Manager API started successfully
+2026-11-27 12:19:56,380 - INFO - app - Task Manager API started successfully
+2026-11-27 12:19:56,424 - INFO - app - Task Manager API started successfully
+2026-11-27 12:19:56,474 - INFO - app - Task Manager API started successfully
+2026-11-27 12:19:56,540 - INFO - app - Task Manager API started successfully
+2026-11-27 12:19:56,541 - INFO - services.task_service - Task creation requested
+2026-11-27 12:19:56,556 - INFO - services.task_service - Task creation successful
+2026-11-27 12:20:19,524 - INFO - app - Task Manager API started successfully
+2026-11-27 12:20:19,669 - INFO - app - Task Manager API started successfully
+2026-11-27 12:20:19,722 - INFO - app - Task Manager API started successfully
+2026-11-27 12:20:19,763 - INFO - app - Task Manager API started successfully
+2026-11-27 12:20:19,805 - INFO - app - Task Manager API started successfully
+2026-11-27 12:20:19,806 - INFO - services.task_service - Task creation requested
+2026-11-27 12:20:19,819 - INFO - services.task_service - Task creation successful
+2026-11-27 12:20:19,859 - INFO - app - Task Manager API started successfully
+2026-11-27 12:20:19,902 - INFO - app - Task Manager API started successfully
+2026-11-27 12:20:19,943 - INFO - app - Task Manager API started successfully
+2026-11-27 12:20:19,986 - INFO - app - Task Manager API started successfully
+2026-11-27 12:20:20,034 - INFO - app - Task Manager API started successfully
+2026-11-27 12:20:20,080 - INFO - app - Task Manager API started successfully
+2026-11-27 12:20:20,126 - INFO - app - Task Manager API started successfully
+2026-11-27 12:20:20,171 - INFO - app - Task Manager API started successfully
+2026-11-27 12:20:20,215 - INFO - app - Task Manager API started successfully
+2026-11-27 12:20:20,263 - INFO - app - Task Manager API started successfully
+2026-11-27 12:20:20,306 - INFO - app - Task Manager API started successfully
+2026-11-27 12:20:20,371 - INFO - app - Task Manager API started successfully
+2026-11-27 12:20:20,372 - INFO - services.task_service - Task creation requested
+2026-11-27 12:20:20,385 - INFO - services.task_service - Task creation successful
+2026-11-27 12:23:43,216 - INFO - app - Task Manager API started successfully
+2026-11-27 12:23:43,356 - INFO - app - Task Manager API started successfully
+2026-11-27 12:23:43,415 - INFO - app - Task Manager API started successfully
+2026-11-27 12:23:43,459 - INFO - app - Task Manager API started successfully
+2026-11-27 12:23:43,504 - INFO - app - Task Manager API started successfully
+2026-11-27 12:23:43,505 - INFO - services.task_service - Task creation requested
+2026-11-27 12:23:43,522 - INFO - services.task_service - Task creation successful
+2026-11-27 12:23:43,567 - INFO - app - Task Manager API started successfully
+2026-11-27 12:23:43,610 - INFO - app - Task Manager API started successfully
+2026-11-27 12:23:43,655 - INFO - app - Task Manager API started successfully
+2026-11-27 12:23:43,701 - INFO - app - Task Manager API started successfully
+2026-11-27 12:23:43,744 - INFO - app - Task Manager API started successfully
+2026-11-27 12:23:43,788 - INFO - app - Task Manager API started successfully
+2026-11-27 12:23:43,836 - INFO - app - Task Manager API started successfully
+2026-11-27 12:23:43,888 - INFO - app - Task Manager API started successfully
+2026-11-27 12:23:43,941 - INFO - app - Task Manager API started successfully
+2026-11-27 12:23:43,985 - INFO - app - Task Manager API started successfully
+2026-11-27 12:23:44,033 - INFO - app - Task Manager API started successfully
+2026-11-27 12:23:44,097 - INFO - app - Task Manager API started successfully
+2026-11-27 12:23:44,098 - INFO - services.task_service - Task creation requested
+2026-11-27 12:23:44,111 - INFO - services.task_service - Task creation successful
+2026-11-27 12:25:18,027 - INFO - app - Task Manager API started successfully
+2026-11-27 12:25:18,180 - INFO - app - Task Manager API started successfully
+2026-11-27 12:25:18,234 - INFO - app - Task Manager API started successfully
+2026-11-27 12:25:18,283 - INFO - app - Task Manager API started successfully
+2026-11-27 12:25:18,329 - INFO - app - Task Manager API started successfully
+2026-11-27 12:25:18,330 - INFO - services.task_service - Task creation requested
+2026-11-27 12:25:18,344 - INFO - services.task_service - Task creation successful
+2026-11-27 12:25:18,390 - INFO - app - Task Manager API started successfully
+2026-11-27 12:25:18,437 - INFO - app - Task Manager API started successfully
+2026-11-27 12:25:18,484 - INFO - app - Task Manager API started successfully
+2026-11-27 12:25:18,532 - INFO - app - Task Manager API started successfully
+2026-11-27 12:25:18,574 - INFO - app - Task Manager API started successfully
+2026-11-27 12:25:18,623 - INFO - app - Task Manager API started successfully
+2026-11-27 12:25:18,666 - INFO - app - Task Manager API started successfully
+2026-11-27 12:25:18,710 - INFO - app - Task Manager API started successfully
+2026-11-27 12:25:18,756 - INFO - app - Task Manager API started successfully
+2026-11-27 12:25:18,800 - INFO - app - Task Manager API started successfully
+2026-11-27 12:25:18,845 - INFO - app - Task Manager API started successfully
+2026-11-27 12:25:18,909 - INFO - app - Task Manager API started successfully
+2026-11-27 12:25:18,910 - INFO - services.task_service - Task creation requested
+2026-11-27 12:25:18,925 - INFO - services.task_service - Task creation successful
+2026-11-27 12:26:28,256 - INFO - app - Task Manager API started successfully
+2026-11-27 12:26:28,396 - INFO - app - Task Manager API started successfully
+2026-11-27 12:26:28,445 - INFO - app - Task Manager API started successfully
+2026-11-27 12:26:28,491 - INFO - app - Task Manager API started successfully
+2026-11-27 12:26:28,537 - INFO - app - Task Manager API started successfully
+2026-11-27 12:26:28,538 - INFO - services.task_service - Task creation requested
+2026-11-27 12:26:28,552 - INFO - services.task_service - Task creation successful
+2026-11-27 12:26:28,598 - INFO - app - Task Manager API started successfully
+2026-11-27 12:26:28,642 - INFO - app - Task Manager API started successfully
+2026-11-27 12:26:28,685 - INFO - app - Task Manager API started successfully
+2026-11-27 12:26:28,726 - INFO - app - Task Manager API started successfully
+2026-11-27 12:26:28,768 - INFO - app - Task Manager API started successfully
+2026-11-27 12:26:28,811 - INFO - app - Task Manager API started successfully
+2026-11-27 12:26:28,852 - INFO - app - Task Manager API started successfully
+2026-11-27 12:26:28,897 - INFO - app - Task Manager API started successfully
+2026-11-27 12:26:28,941 - INFO - app - Task Manager API started successfully
+2026-11-27 12:26:28,989 - INFO - app - Task Manager API started successfully
+2026-11-27 12:26:29,040 - INFO - app - Task Manager API started successfully
+2026-11-27 12:26:29,112 - INFO - app - Task Manager API started successfully
+2026-11-27 12:26:29,113 - INFO - services.task_service - Task creation requested
+2026-11-27 12:26:29,127 - INFO - services.task_service - Task creation successful
+2026-11-27 12:27:52,823 - INFO - app - Task Manager API started successfully
+2026-11-27 12:27:52,963 - INFO - app - Task Manager API started successfully
+2026-11-27 12:27:53,016 - INFO - app - Task Manager API started successfully
+2026-11-27 12:27:53,065 - INFO - app - Task Manager API started successfully
+2026-11-27 12:27:53,110 - INFO - app - Task Manager API started successfully
+2026-11-27 12:27:53,111 - INFO - services.task_service - Task creation requested
+2026-11-27 12:27:53,126 - INFO - services.task_service - Task creation successful
+2026-11-27 12:27:53,173 - INFO - app - Task Manager API started successfully
+2026-11-27 12:27:53,217 - INFO - app - Task Manager API started successfully
+2026-11-27 12:27:53,270 - INFO - app - Task Manager API started successfully
+2026-11-27 12:27:53,319 - INFO - app - Task Manager API started successfully
+2026-11-27 12:27:53,373 - INFO - app - Task Manager API started successfully
+2026-11-27 12:27:53,416 - INFO - app - Task Manager API started successfully
+2026-11-27 12:27:53,458 - INFO - app - Task Manager API started successfully
+2026-11-27 12:27:53,511 - INFO - app - Task Manager API started successfully
+2026-11-27 12:27:53,554 - INFO - app - Task Manager API started successfully
+2026-11-27 12:27:53,603 - INFO - app - Task Manager API started successfully
+2026-11-27 12:27:53,647 - INFO - app - Task Manager API started successfully
+2026-11-27 12:27:53,709 - INFO - app - Task Manager API started successfully
+2026-11-27 12:27:53,710 - INFO - services.task_service - Task creation requested
+2026-11-27 12:27:53,727 - INFO - services.task_service - Task creation successful
+2026-11-27 13:09:39,343 - INFO - app - Task Manager API started successfully
+2026-11-27 13:09:39,567 - INFO - app - Task Manager API started successfully
+2026-11-27 13:09:39,633 - INFO - app - Task Manager API started successfully
+2026-11-27 13:09:39,673 - INFO - app - Task Manager API started successfully
+2026-11-27 13:09:39,724 - INFO - app - Task Manager API started successfully
+2026-11-27 13:09:39,725 - INFO - services.task_service - Task creation requested
+2026-11-27 13:09:39,738 - INFO - services.task_service - Task creation successful
+2026-11-27 13:09:39,783 - INFO - app - Task Manager API started successfully
+2026-11-27 13:09:39,827 - INFO - app - Task Manager API started successfully
+2026-11-27 13:09:39,867 - INFO - app - Task Manager API started successfully
+2026-11-27 13:09:39,906 - INFO - app - Task Manager API started successfully
+2026-11-27 13:09:39,958 - INFO - app - Task Manager API started successfully
+2026-11-27 13:09:40,013 - INFO - app - Task Manager API started successfully
+2026-11-27 13:09:40,074 - INFO - app - Task Manager API started successfully
+2026-11-27 13:09:40,117 - INFO - app - Task Manager API started successfully
+2026-11-27 13:09:40,164 - INFO - app - Task Manager API started successfully
+2026-11-27 13:09:40,206 - INFO - app - Task Manager API started successfully
+2026-11-27 13:09:40,249 - INFO - app - Task Manager API started successfully
+2026-11-27 13:09:40,309 - INFO - app - Task Manager API started successfully
+2026-11-27 13:09:40,311 - INFO - services.task_service - Task creation requested
+2026-11-27 13:09:40,323 - INFO - services.task_service - Task creation successful
+2026-11-27 13:10:06,672 - INFO - app - Task Manager API started successfully
+2026-11-27 13:10:06,813 - INFO - app - Task Manager API started successfully
+2026-11-27 13:10:06,865 - INFO - app - Task Manager API started successfully
+2026-11-27 13:10:06,910 - INFO - app - Task Manager API started successfully
+2026-11-27 13:10:06,960 - INFO - app - Task Manager API started successfully
+2026-11-27 13:10:06,961 - INFO - services.task_service - Task creation requested
+2026-11-27 13:10:06,975 - INFO - services.task_service - Task creation successful
+2026-11-27 13:10:07,023 - INFO - app - Task Manager API started successfully
+2026-11-27 13:10:07,066 - INFO - app - Task Manager API started successfully
+2026-11-27 13:10:07,108 - INFO - app - Task Manager API started successfully
+2026-11-27 13:10:07,150 - INFO - app - Task Manager API started successfully
+2026-11-27 13:10:07,191 - INFO - app - Task Manager API started successfully
+2026-11-27 13:10:07,232 - INFO - app - Task Manager API started successfully
+2026-11-27 13:10:07,274 - INFO - app - Task Manager API started successfully
+2026-11-27 13:10:07,315 - INFO - app - Task Manager API started successfully
+2026-11-27 13:10:07,359 - INFO - app - Task Manager API started successfully
+2026-11-27 13:10:07,401 - INFO - app - Task Manager API started successfully
+2026-11-27 13:10:07,445 - INFO - app - Task Manager API started successfully
+2026-11-27 13:10:07,504 - INFO - app - Task Manager API started successfully
+2026-11-27 13:10:07,505 - INFO - services.task_service - Task creation requested
+2026-11-27 13:10:07,520 - INFO - services.task_service - Task creation successful
+2026-11-30 12:22:36,059 - INFO - app - Task Manager API started successfully
+2026-11-30 12:22:36,307 - INFO - app - Task Manager API started successfully
+2026-11-30 12:22:36,369 - INFO - app - Task Manager API started successfully
+2026-11-30 12:22:36,410 - INFO - app - Task Manager API started successfully
+2026-11-30 12:22:36,449 - INFO - app - Task Manager API started successfully
+2026-11-30 12:22:36,450 - INFO - services.task_service - Task creation requested
+2026-11-30 12:22:36,463 - INFO - services.task_service - Task creation successful
+2026-11-30 12:22:36,502 - INFO - app - Task Manager API started successfully
+2026-11-30 12:22:36,547 - INFO - app - Task Manager API started successfully
+2026-11-30 12:22:36,585 - INFO - app - Task Manager API started successfully
+2026-11-30 12:22:36,625 - INFO - app - Task Manager API started successfully
+2026-11-30 12:22:36,665 - INFO - app - Task Manager API started successfully
+2026-11-30 12:22:36,705 - INFO - app - Task Manager API started successfully
+2026-11-30 12:22:36,745 - INFO - app - Task Manager API started successfully
+2026-11-30 12:22:36,785 - INFO - app - Task Manager API started successfully
+2026-11-30 12:22:36,829 - INFO - app - Task Manager API started successfully
+2026-11-30 12:22:36,867 - INFO - app - Task Manager API started successfully
+2026-11-30 12:22:36,914 - INFO - app - Task Manager API started successfully
+2026-11-30 12:22:36,968 - INFO - app - Task Manager API started successfully
+2026-11-30 12:22:36,969 - INFO - services.task_service - Task creation requested
+2026-11-30 12:22:36,983 - INFO - services.task_service - Task creation successful
+2026-11-30 12:23:59,308 - INFO - app - Task Manager API started successfully
+2026-11-30 12:23:59,538 - INFO - app - Task Manager API started successfully
+2026-11-30 12:23:59,607 - INFO - app - Task Manager API started successfully
+2026-11-30 12:23:59,657 - INFO - app - Task Manager API started successfully
+2026-11-30 12:23:59,697 - INFO - app - Task Manager API started successfully
+2026-11-30 12:23:59,698 - INFO - services.task_service - Task creation requested
+2026-11-30 12:23:59,710 - INFO - services.task_service - Task creation successful
+2026-11-30 12:23:59,749 - INFO - app - Task Manager API started successfully
+2026-11-30 12:23:59,792 - INFO - app - Task Manager API started successfully
+2026-11-30 12:23:59,835 - INFO - app - Task Manager API started successfully
+2026-11-30 12:23:59,881 - INFO - app - Task Manager API started successfully
+2026-11-30 12:23:59,920 - INFO - app - Task Manager API started successfully
+2026-11-30 12:23:59,963 - INFO - app - Task Manager API started successfully
+2026-11-30 12:24:00,002 - INFO - app - Task Manager API started successfully
+2026-11-30 12:24:00,049 - INFO - app - Task Manager API started successfully
+2026-11-30 12:24:00,091 - INFO - app - Task Manager API started successfully
+2026-11-30 12:24:00,132 - INFO - app - Task Manager API started successfully
+2026-11-30 12:24:00,176 - INFO - app - Task Manager API started successfully
+2026-11-30 12:24:00,231 - INFO - app - Task Manager API started successfully
+2026-11-30 12:24:00,233 - INFO - services.task_service - Task creation requested
+2026-11-30 12:24:00,245 - INFO - services.task_service - Task creation successful
+2026-11-30 12:34:19,954 - INFO - app - Task Manager API started successfully
+2026-11-30 12:35:14,141 - INFO - app - Task Manager API started successfully
+2026-11-30 13:38:21,167 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:39:56,052 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:39:56,336 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:39:56,362 - INFO - services.task_service - Task creation requested
+2026-11-30 13:39:56,376 - INFO - services.task_service - Task creation successful
+2026-11-30 13:40:24,130 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:40:24,274 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:40:24,327 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:40:24,374 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:40:24,423 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:40:24,424 - INFO - services.task_service - Task creation requested
+2026-11-30 13:40:24,439 - INFO - services.task_service - Task creation successful
+2026-11-30 13:40:24,481 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:40:24,525 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:40:24,567 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:40:24,609 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:40:24,651 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:40:24,694 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:40:24,734 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:40:24,787 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:40:24,832 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:40:24,886 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:40:24,938 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:40:25,009 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:40:25,010 - INFO - services.task_service - Task creation requested
+2026-11-30 13:40:25,024 - INFO - services.task_service - Task creation successful
+2026-11-30 13:40:41,164 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:40:41,315 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:40:41,366 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:40:41,422 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:40:41,472 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:40:41,473 - INFO - services.task_service - Task creation requested
+2026-11-30 13:40:41,486 - INFO - services.task_service - Task creation successful
+2026-11-30 13:40:41,528 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:40:41,570 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:40:41,612 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:40:41,654 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:40:41,706 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:40:41,747 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:40:41,790 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:40:41,835 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:40:41,883 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:40:41,927 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:40:41,976 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:40:42,038 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:40:42,039 - INFO - services.task_service - Task creation requested
+2026-11-30 13:40:42,064 - INFO - services.task_service - Task creation successful
+2026-11-30 13:41:21,336 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:41:21,476 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:41:21,527 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:41:21,572 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:41:21,615 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:41:21,616 - INFO - services.task_service - Task creation requested
+2026-11-30 13:41:21,632 - INFO - services.task_service - Task creation successful
+2026-11-30 13:41:21,674 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:41:21,720 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:41:21,763 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:41:21,812 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:41:21,854 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:41:21,900 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:41:21,945 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:41:21,987 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:41:22,034 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:41:22,077 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:41:22,122 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:41:22,183 - INFO - tm6_app - Task Manager API started successfully
+2026-11-30 13:41:22,184 - INFO - services.task_service - Task creation requested
+2026-11-30 13:41:22,197 - INFO - services.task_service - Task creation successful
+2026-12-01 15:18:58,856 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:18:59,108 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:18:59,182 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:18:59,224 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:18:59,262 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:18:59,262 - INFO - services.task_service - Task creation requested
+2026-12-01 15:18:59,276 - INFO - services.task_service - Task creation successful
+2026-12-01 15:18:59,318 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:18:59,357 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:18:59,395 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:18:59,434 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:18:59,476 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:18:59,512 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:18:59,550 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:18:59,589 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:18:59,630 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:18:59,678 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:18:59,721 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:18:59,774 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:18:59,775 - INFO - services.task_service - Task creation requested
+2026-12-01 15:18:59,788 - INFO - services.task_service - Task creation successful
+2026-12-01 15:18:59,846 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:18:59,847 - INFO - services.task_service - Task creation requested
+2026-12-01 15:18:59,859 - INFO - services.task_service - Task creation successful
+2026-12-01 15:20:50,035 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:20:50,181 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:20:50,227 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:20:50,267 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:20:50,320 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:20:50,322 - INFO - services.task_service - Task creation requested
+2026-12-01 15:20:50,334 - INFO - services.task_service - Task creation successful
+2026-12-01 15:20:50,372 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:20:50,426 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:20:50,466 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:20:50,514 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:20:50,554 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:20:50,595 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:20:50,636 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:20:50,674 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:20:50,713 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:20:50,751 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:20:50,792 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:20:50,843 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:20:50,844 - INFO - services.task_service - Task creation requested
+2026-12-01 15:20:50,857 - INFO - services.task_service - Task creation successful
+2026-12-01 15:20:50,908 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:20:50,910 - INFO - services.task_service - Task creation requested
+2026-12-01 15:20:50,922 - INFO - services.task_service - Task creation successful
+2026-12-01 15:21:07,816 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:21:07,961 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:21:08,009 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:21:08,049 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:21:08,096 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:21:08,097 - INFO - services.task_service - Task creation requested
+2026-12-01 15:21:08,110 - INFO - services.task_service - Task creation successful
+2026-12-01 15:21:08,149 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:21:08,192 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:21:08,232 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:21:08,271 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:21:08,310 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:21:08,353 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:21:08,393 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:21:08,438 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:21:08,479 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:21:08,521 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:21:08,560 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:21:08,615 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:21:08,617 - INFO - services.task_service - Task creation requested
+2026-12-01 15:21:08,629 - INFO - services.task_service - Task creation successful
+2026-12-01 15:21:08,684 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 15:21:08,685 - INFO - services.task_service - Task creation requested
+2026-12-01 15:21:08,698 - INFO - services.task_service - Task creation successful
+2026-12-01 16:04:54,154 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:04:54,378 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:04:54,442 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:04:54,487 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:04:54,529 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:04:54,529 - INFO - services.task_service - Task creation requested
+2026-12-01 16:04:54,542 - INFO - services.task_service - Task creation successful
+2026-12-01 16:04:54,587 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:04:54,629 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:04:54,674 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:04:54,716 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:04:54,759 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:04:54,799 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:04:54,842 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:04:54,887 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:04:54,931 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:04:54,976 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:04:55,021 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:04:55,077 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:04:55,078 - INFO - services.task_service - Task creation requested
+2026-12-01 16:04:55,091 - INFO - services.task_service - Task creation successful
+2026-12-01 16:04:55,149 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:04:55,150 - INFO - services.task_service - Task creation requested
+2026-12-01 16:04:55,164 - INFO - services.task_service - Task creation successful
+2026-12-01 16:09:38,520 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:09:38,667 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:09:38,715 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:09:38,763 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:09:38,813 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:09:38,814 - INFO - services.task_service - Task creation requested
+2026-12-01 16:09:38,835 - INFO - services.task_service - Task creation successful
+2026-12-01 16:09:38,900 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:09:38,940 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:09:38,980 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:09:39,022 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:09:39,074 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:09:39,116 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:09:39,156 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:09:39,196 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:09:39,249 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:09:39,289 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:09:39,339 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:09:39,400 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:09:39,401 - INFO - services.task_service - Task creation requested
+2026-12-01 16:09:39,414 - INFO - services.task_service - Task creation successful
+2026-12-01 16:09:39,485 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:09:39,486 - INFO - services.task_service - Task creation requested
+2026-12-01 16:09:39,499 - INFO - services.task_service - Task creation successful
+2026-12-01 16:09:39,559 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:09:39,560 - INFO - services.task_service - Task creation requested
+2026-12-01 16:09:39,573 - INFO - services.task_service - Task creation successful
+2026-12-01 16:10:20,651 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:10:20,776 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:10:20,827 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:10:20,881 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:10:20,922 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:10:20,924 - INFO - services.task_service - Task creation requested
+2026-12-01 16:10:20,938 - INFO - services.task_service - Task creation successful
+2026-12-01 16:10:20,977 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:10:21,021 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:10:21,065 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:10:21,113 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:10:21,154 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:10:21,199 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:10:21,242 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:10:21,284 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:10:21,325 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:10:21,370 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:10:21,412 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:10:21,484 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:10:21,485 - INFO - services.task_service - Task creation requested
+2026-12-01 16:10:21,497 - INFO - services.task_service - Task creation successful
+2026-12-01 16:10:21,559 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:10:21,560 - INFO - services.task_service - Task creation requested
+2026-12-01 16:10:21,572 - INFO - services.task_service - Task creation successful
+2026-12-01 16:10:21,627 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:10:21,629 - INFO - services.task_service - Task creation requested
+2026-12-01 16:10:21,646 - INFO - services.task_service - Task creation successful
+2026-12-01 16:11:51,796 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:11:51,921 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:11:51,967 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:11:52,008 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:11:52,049 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:11:52,050 - INFO - services.task_service - Task creation requested
+2026-12-01 16:11:52,071 - INFO - services.task_service - Task creation successful
+2026-12-01 16:11:52,109 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:11:52,148 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:11:52,185 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:11:52,225 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:11:52,263 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:11:52,299 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:11:52,349 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:11:52,393 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:11:52,431 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:11:52,476 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:11:52,517 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:11:52,579 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:11:52,581 - INFO - services.task_service - Task creation requested
+2026-12-01 16:11:52,593 - INFO - services.task_service - Task creation successful
+2026-12-01 16:11:52,652 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:11:52,653 - INFO - services.task_service - Task creation requested
+2026-12-01 16:11:52,675 - INFO - services.task_service - Task creation successful
+2026-12-01 16:11:52,731 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:11:52,732 - INFO - services.task_service - Task creation requested
+2026-12-01 16:11:52,744 - INFO - services.task_service - Task creation successful
+2026-12-01 16:12:52,737 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:12:52,885 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:12:52,932 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:12:52,974 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:12:53,019 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:12:53,020 - INFO - services.task_service - Task creation requested
+2026-12-01 16:12:53,033 - INFO - services.task_service - Task creation successful
+2026-12-01 16:12:53,073 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:12:53,115 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:12:53,156 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:12:53,196 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:12:53,249 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:12:53,286 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:12:53,334 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:12:53,373 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:12:53,415 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:12:53,459 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:12:53,499 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:12:53,552 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:12:53,553 - INFO - services.task_service - Task creation requested
+2026-12-01 16:12:53,567 - INFO - services.task_service - Task creation successful
+2026-12-01 16:12:53,624 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:12:53,625 - INFO - services.task_service - Task creation requested
+2026-12-01 16:12:53,637 - INFO - services.task_service - Task creation successful
+2026-12-01 16:12:53,705 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:12:53,707 - INFO - services.task_service - Task creation requested
+2026-12-01 16:12:53,720 - INFO - services.task_service - Task creation successful
+2026-12-01 16:18:02,435 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:18:02,579 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:18:02,635 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:18:02,677 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:18:02,719 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:18:02,720 - INFO - services.task_service - Task creation requested
+2026-12-01 16:18:02,733 - INFO - services.task_service - Task creation successful
+2026-12-01 16:18:02,776 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:18:02,818 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:18:02,862 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:18:02,901 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:18:02,938 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:18:02,976 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:18:03,017 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:18:03,057 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:18:03,096 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:18:03,137 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:18:03,195 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:18:03,252 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:18:03,253 - INFO - services.task_service - Task creation requested
+2026-12-01 16:18:03,268 - INFO - services.task_service - Task creation successful
+2026-12-01 16:18:03,327 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:18:03,328 - INFO - services.task_service - Task creation requested
+2026-12-01 16:18:03,340 - INFO - services.task_service - Task creation successful
+2026-12-01 16:18:03,400 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:18:03,401 - INFO - services.task_service - Task creation requested
+2026-12-01 16:18:03,415 - INFO - services.task_service - Task creation successful
+2026-12-01 16:18:03,471 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:32:08,587 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:32:08,659 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8000
+2026-12-01 16:32:08,659 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2026-12-01 16:32:08,662 - INFO - werkzeug -  * Restarting with stat
+2026-12-01 16:32:09,018 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:32:09,038 - WARNING - werkzeug -  * Debugger is active!
+2026-12-01 16:32:09,041 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-01 16:32:24,431 - INFO - werkzeug - 127.0.0.1 - - [01/Dec/2026 16:32:24] "[31m[1mPUT /tasks/1 HTTP/1.1[0m" 400 -
+2026-12-01 16:32:44,593 - INFO - werkzeug - 127.0.0.1 - - [01/Dec/2026 16:32:44] "[31m[1mPUT /tasks/1 HTTP/1.1[0m" 400 -
+2026-12-01 16:33:21,608 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_tasks.py', reloading
+2026-12-01 16:33:21,638 - INFO - werkzeug -  * Restarting with stat
+2026-12-01 16:33:22,620 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:33:22,666 - WARNING - werkzeug -  * Debugger is active!
+2026-12-01 16:33:22,668 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-01 16:33:32,789 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_tasks.py', reloading
+2026-12-01 16:33:32,819 - INFO - werkzeug -  * Restarting with stat
+2026-12-01 16:33:33,172 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:33:33,198 - WARNING - werkzeug -  * Debugger is active!
+2026-12-01 16:33:33,200 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-01 16:33:36,248 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_tasks.py', reloading
+2026-12-01 16:33:36,277 - INFO - werkzeug -  * Restarting with stat
+2026-12-01 16:33:36,628 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:33:36,653 - WARNING - werkzeug -  * Debugger is active!
+2026-12-01 16:33:36,655 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-01 16:33:42,752 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_tasks.py', reloading
+2026-12-01 16:33:42,785 - INFO - werkzeug -  * Restarting with stat
+2026-12-01 16:33:43,190 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:33:43,216 - WARNING - werkzeug -  * Debugger is active!
+2026-12-01 16:33:43,218 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-01 16:33:45,259 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_tasks.py', reloading
+2026-12-01 16:33:45,288 - INFO - werkzeug -  * Restarting with stat
+2026-12-01 16:33:45,637 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:33:45,657 - WARNING - werkzeug -  * Debugger is active!
+2026-12-01 16:33:45,659 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-01 16:33:58,786 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_tasks.py', reloading
+2026-12-01 16:33:58,816 - INFO - werkzeug -  * Restarting with stat
+2026-12-01 16:33:59,174 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:33:59,196 - WARNING - werkzeug -  * Debugger is active!
+2026-12-01 16:33:59,198 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-01 16:34:09,299 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_tasks.py', reloading
+2026-12-01 16:34:09,331 - INFO - werkzeug -  * Restarting with stat
+2026-12-01 16:34:09,693 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:34:09,714 - WARNING - werkzeug -  * Debugger is active!
+2026-12-01 16:34:09,716 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-01 16:34:12,775 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_tasks.py', reloading
+2026-12-01 16:34:12,807 - INFO - werkzeug -  * Restarting with stat
+2026-12-01 16:34:13,165 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:34:13,186 - WARNING - werkzeug -  * Debugger is active!
+2026-12-01 16:34:13,188 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-01 16:34:17,242 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_tasks.py', reloading
+2026-12-01 16:34:17,272 - INFO - werkzeug -  * Restarting with stat
+2026-12-01 16:34:17,629 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:34:17,650 - WARNING - werkzeug -  * Debugger is active!
+2026-12-01 16:34:17,652 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-01 16:34:26,746 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_tasks.py', reloading
+2026-12-01 16:34:26,777 - INFO - werkzeug -  * Restarting with stat
+2026-12-01 16:34:27,133 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:34:27,154 - WARNING - werkzeug -  * Debugger is active!
+2026-12-01 16:34:27,156 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-01 16:34:46,338 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_tasks.py', reloading
+2026-12-01 16:34:46,378 - INFO - werkzeug -  * Restarting with stat
+2026-12-01 16:34:46,811 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:34:46,832 - WARNING - werkzeug -  * Debugger is active!
+2026-12-01 16:34:46,834 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-01 16:34:47,865 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_tasks.py', reloading
+2026-12-01 16:34:47,896 - INFO - werkzeug -  * Restarting with stat
+2026-12-01 16:34:48,256 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:34:48,276 - WARNING - werkzeug -  * Debugger is active!
+2026-12-01 16:34:48,279 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-01 16:34:56,363 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_tasks.py', reloading
+2026-12-01 16:34:56,393 - INFO - werkzeug -  * Restarting with stat
+2026-12-01 16:34:56,759 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:34:56,787 - WARNING - werkzeug -  * Debugger is active!
+2026-12-01 16:34:56,790 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-01 16:34:59,844 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_tasks.py', reloading
+2026-12-01 16:34:59,874 - INFO - werkzeug -  * Restarting with stat
+2026-12-01 16:35:00,254 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:35:00,275 - WARNING - werkzeug -  * Debugger is active!
+2026-12-01 16:35:00,277 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-01 16:35:17,433 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_tasks.py', reloading
+2026-12-01 16:35:17,473 - INFO - werkzeug -  * Restarting with stat
+2026-12-01 16:35:17,927 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:35:17,949 - WARNING - werkzeug -  * Debugger is active!
+2026-12-01 16:35:17,952 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-01 16:35:35,106 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_tasks.py', reloading
+2026-12-01 16:35:35,135 - INFO - werkzeug -  * Restarting with stat
+2026-12-01 16:35:35,491 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:35:35,513 - WARNING - werkzeug -  * Debugger is active!
+2026-12-01 16:35:35,515 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-01 16:35:37,554 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_tasks.py', reloading
+2026-12-01 16:35:37,584 - INFO - werkzeug -  * Restarting with stat
+2026-12-01 16:35:37,943 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:35:37,964 - WARNING - werkzeug -  * Debugger is active!
+2026-12-01 16:35:37,966 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-01 16:35:47,553 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:35:47,790 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:35:47,844 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:35:47,887 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:35:47,940 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:35:47,941 - INFO - services.task_service - Task creation requested
+2026-12-01 16:35:47,954 - INFO - services.task_service - Task creation successful
+2026-12-01 16:35:47,996 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:35:48,040 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:35:48,081 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:35:48,122 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:35:48,169 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:35:48,208 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:35:48,254 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:35:48,305 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:35:48,354 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:35:48,414 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:35:48,457 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:35:48,530 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:35:48,531 - INFO - services.task_service - Task creation requested
+2026-12-01 16:35:48,544 - INFO - services.task_service - Task creation successful
+2026-12-01 16:35:48,598 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:35:48,599 - INFO - services.task_service - Task creation requested
+2026-12-01 16:35:48,619 - INFO - services.task_service - Task creation successful
+2026-12-01 16:35:48,680 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:35:48,682 - INFO - services.task_service - Task creation requested
+2026-12-01 16:35:48,697 - INFO - services.task_service - Task creation successful
+2026-12-01 16:35:48,762 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:35:48,815 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:35:48,816 - INFO - services.task_service - Task creation requested
+2026-12-01 16:35:48,841 - INFO - services.task_service - Task creation successful
+2026-12-01 16:37:26,666 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:37:26,827 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:37:26,875 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:37:26,916 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:37:26,958 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:37:26,959 - INFO - services.task_service - Task creation requested
+2026-12-01 16:37:26,972 - INFO - services.task_service - Task creation successful
+2026-12-01 16:37:27,012 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:37:27,052 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:37:27,095 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:37:27,136 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:37:27,179 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:37:27,219 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:37:27,257 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:37:27,301 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:37:27,341 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:37:27,380 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:37:27,428 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:37:27,482 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:37:27,483 - INFO - services.task_service - Task creation requested
+2026-12-01 16:37:27,496 - INFO - services.task_service - Task creation successful
+2026-12-01 16:37:27,550 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:37:27,551 - INFO - services.task_service - Task creation requested
+2026-12-01 16:37:27,563 - INFO - services.task_service - Task creation successful
+2026-12-01 16:37:27,620 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:37:27,622 - INFO - services.task_service - Task creation requested
+2026-12-01 16:37:27,635 - INFO - services.task_service - Task creation successful
+2026-12-01 16:37:27,692 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:37:27,735 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:37:27,736 - INFO - services.task_service - Task creation requested
+2026-12-01 16:37:27,748 - INFO - services.task_service - Task creation successful
+2026-12-01 16:38:10,818 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:38:10,971 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:38:11,019 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:38:11,059 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:38:11,101 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:38:11,102 - INFO - services.task_service - Task creation requested
+2026-12-01 16:38:11,115 - INFO - services.task_service - Task creation successful
+2026-12-01 16:38:11,154 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:38:11,195 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:38:11,242 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:38:11,284 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:38:11,331 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:38:11,375 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:38:11,417 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:38:11,459 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:38:11,500 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:38:11,542 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:38:11,583 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:38:11,637 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:38:11,638 - INFO - services.task_service - Task creation requested
+2026-12-01 16:38:11,650 - INFO - services.task_service - Task creation successful
+2026-12-01 16:38:11,704 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:38:11,705 - INFO - services.task_service - Task creation requested
+2026-12-01 16:38:11,720 - INFO - services.task_service - Task creation successful
+2026-12-01 16:38:11,778 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:38:11,779 - INFO - services.task_service - Task creation requested
+2026-12-01 16:38:11,793 - INFO - services.task_service - Task creation successful
+2026-12-01 16:38:11,847 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:38:11,894 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:38:11,895 - INFO - services.task_service - Task creation requested
+2026-12-01 16:38:11,909 - INFO - services.task_service - Task creation successful
+2026-12-01 16:39:01,828 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:39:01,988 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:39:02,047 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:39:02,089 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:39:02,130 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:39:02,132 - INFO - services.task_service - Task creation requested
+2026-12-01 16:39:02,148 - INFO - services.task_service - Task creation successful
+2026-12-01 16:39:02,186 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:39:02,225 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:39:02,264 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:39:02,303 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:39:02,341 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:39:02,380 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:39:02,421 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:39:02,459 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:39:02,498 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:39:02,539 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:39:02,584 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:39:02,646 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:39:02,647 - INFO - services.task_service - Task creation requested
+2026-12-01 16:39:02,659 - INFO - services.task_service - Task creation successful
+2026-12-01 16:39:02,717 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:39:02,718 - INFO - services.task_service - Task creation requested
+2026-12-01 16:39:02,730 - INFO - services.task_service - Task creation successful
+2026-12-01 16:39:02,785 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:39:02,786 - INFO - services.task_service - Task creation requested
+2026-12-01 16:39:02,799 - INFO - services.task_service - Task creation successful
+2026-12-01 16:39:02,863 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:39:02,900 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:39:02,901 - INFO - services.task_service - Task creation requested
+2026-12-01 16:39:02,914 - INFO - services.task_service - Task creation successful
+2026-12-01 16:41:33,673 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:41:33,829 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:41:33,889 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:41:33,937 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:41:33,980 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:41:33,981 - INFO - services.task_service - Task creation requested
+2026-12-01 16:41:33,993 - INFO - services.task_service - Task creation successful
+2026-12-01 16:41:34,038 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:41:34,078 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:41:34,117 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:41:34,157 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:41:34,196 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:41:34,232 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:41:34,275 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:41:34,313 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:41:34,351 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:41:34,394 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:41:34,434 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:41:34,495 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:41:34,496 - INFO - services.task_service - Task creation requested
+2026-12-01 16:41:34,510 - INFO - services.task_service - Task creation successful
+2026-12-01 16:41:34,565 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:41:34,566 - INFO - services.task_service - Task creation requested
+2026-12-01 16:41:34,578 - INFO - services.task_service - Task creation successful
+2026-12-01 16:41:34,638 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:41:34,639 - INFO - services.task_service - Task creation requested
+2026-12-01 16:41:34,653 - INFO - services.task_service - Task creation successful
+2026-12-01 16:41:34,708 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:41:34,747 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:41:34,748 - INFO - services.task_service - Task creation requested
+2026-12-01 16:41:34,761 - INFO - services.task_service - Task creation successful
+2026-12-01 16:54:22,317 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:54:22,600 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:54:22,674 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:54:22,730 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:54:22,793 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:54:22,794 - INFO - services.task_service - Task creation requested
+2026-12-01 16:54:22,815 - INFO - services.task_service - Task creation successful
+2026-12-01 16:54:22,870 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:54:22,921 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:54:22,979 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:54:23,035 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:54:23,101 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:54:23,149 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:54:23,206 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:54:23,257 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:54:23,317 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:54:23,371 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:54:23,421 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:54:23,488 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:54:23,490 - INFO - services.task_service - Task creation requested
+2026-12-01 16:54:23,508 - INFO - services.task_service - Task creation successful
+2026-12-01 16:54:23,573 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:54:23,574 - INFO - services.task_service - Task creation requested
+2026-12-01 16:54:23,594 - INFO - services.task_service - Task creation successful
+2026-12-01 16:54:23,664 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:54:23,666 - INFO - services.task_service - Task creation requested
+2026-12-01 16:54:23,683 - INFO - services.task_service - Task creation successful
+2026-12-01 16:54:23,750 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:54:23,798 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:54:23,799 - INFO - services.task_service - Task creation requested
+2026-12-01 16:54:23,820 - INFO - services.task_service - Task creation successful
+2026-12-01 16:54:23,905 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:54:23,906 - INFO - services.task_service - Task creation requested
+2026-12-01 16:54:23,921 - INFO - services.task_service - Task creation successful
+2026-12-01 16:54:23,969 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:54:24,024 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:54:24,025 - INFO - services.task_service - Task creation requested
+2026-12-01 16:54:24,041 - INFO - services.task_service - Task creation successful
+2026-12-01 16:54:24,094 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:54:24,095 - INFO - services.task_service - Task creation requested
+2026-12-01 16:54:24,113 - INFO - services.task_service - Task creation successful
+2026-12-01 16:55:28,446 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:55:28,583 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:55:28,632 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:55:28,681 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:55:28,719 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:55:28,720 - INFO - services.task_service - Task creation requested
+2026-12-01 16:55:28,732 - INFO - services.task_service - Task creation successful
+2026-12-01 16:55:28,770 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:55:28,812 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:55:28,864 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:55:28,906 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:55:28,944 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:55:28,983 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:55:29,027 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:55:29,071 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:55:29,111 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:55:29,158 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:55:29,201 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:55:29,255 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:55:29,256 - INFO - services.task_service - Task creation requested
+2026-12-01 16:55:29,272 - INFO - services.task_service - Task creation successful
+2026-12-01 16:55:29,329 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:55:29,330 - INFO - services.task_service - Task creation requested
+2026-12-01 16:55:29,343 - INFO - services.task_service - Task creation successful
+2026-12-01 16:55:29,401 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:55:29,402 - INFO - services.task_service - Task creation requested
+2026-12-01 16:55:29,414 - INFO - services.task_service - Task creation successful
+2026-12-01 16:55:29,466 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:55:29,511 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:55:29,512 - INFO - services.task_service - Task creation requested
+2026-12-01 16:55:29,526 - INFO - services.task_service - Task creation successful
+2026-12-01 16:55:29,576 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:55:29,578 - INFO - services.task_service - Task creation requested
+2026-12-01 16:55:29,589 - INFO - services.task_service - Task creation successful
+2026-12-01 16:55:29,627 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:55:29,668 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:55:29,669 - INFO - services.task_service - Task creation requested
+2026-12-01 16:55:29,681 - INFO - services.task_service - Task creation successful
+2026-12-01 16:55:29,721 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 16:55:29,722 - INFO - services.task_service - Task creation requested
+2026-12-01 16:55:29,734 - INFO - services.task_service - Task creation successful
+2026-12-01 17:02:13,994 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:14,159 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:14,213 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:14,261 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:14,301 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:14,302 - INFO - services.task_service - Task creation requested
+2026-12-01 17:02:14,314 - INFO - services.task_service - Task creation successful
+2026-12-01 17:02:14,357 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:14,397 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:14,437 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:14,477 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:14,515 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:14,555 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:14,630 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:14,671 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:14,709 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:14,747 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:14,789 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:14,839 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:14,840 - INFO - services.task_service - Task creation requested
+2026-12-01 17:02:14,853 - INFO - services.task_service - Task creation successful
+2026-12-01 17:02:14,908 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:14,909 - INFO - services.task_service - Task creation requested
+2026-12-01 17:02:14,921 - INFO - services.task_service - Task creation successful
+2026-12-01 17:02:14,975 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:14,977 - INFO - services.task_service - Task creation requested
+2026-12-01 17:02:14,989 - INFO - services.task_service - Task creation successful
+2026-12-01 17:02:15,044 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:15,085 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:15,086 - INFO - services.task_service - Task creation requested
+2026-12-01 17:02:15,098 - INFO - services.task_service - Task creation successful
+2026-12-01 17:02:15,151 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:15,152 - INFO - services.task_service - Task creation requested
+2026-12-01 17:02:15,163 - INFO - services.task_service - Task creation successful
+2026-12-01 17:02:15,201 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:15,245 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:15,246 - INFO - services.task_service - Task creation requested
+2026-12-01 17:02:15,258 - INFO - services.task_service - Task creation successful
+2026-12-01 17:02:15,300 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:15,301 - INFO - services.task_service - Task creation requested
+2026-12-01 17:02:15,312 - INFO - services.task_service - Task creation successful
+2026-12-01 17:02:15,352 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:15,354 - INFO - services.task_service - Task creation requested
+2026-12-01 17:02:15,366 - INFO - services.task_service - Task creation successful
+2026-12-01 17:02:15,370 - ERROR - tm6_app - Unexpected application error
+Traceback (most recent call last):
+  File "F:\Python\Code\flask_fastapi_learning\venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "F:\Python\Code\flask_fastapi_learning\venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "F:\Python\Code\flask_fastapi_learning\task_manager6\routes\task_routes.py", line 145, in delete_task
+    deleted_task = delete_task_service(task_id)
+  File "F:\Python\Code\flask_fastapi_learning\task_manager6\services\task_service.py", line 30, in delete_task_service
+    return delete_task_by_id(task_id)
+  File "F:\Python\Code\flask_fastapi_learning\task_manager6\repositories\task_repository.py", line 159, in delete_task_by_id
+    cursor.execute(
+    ~~~~~~~~~~~~~~^
+        "DELETE FROM tasks WHERE id=? RETURNING *",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        (task_id,)
+        ^^^^^^^^^^
+    )
+    ^
+sqlite3.IntegrityError: FOREIGN KEY constraint failed
+2026-12-01 17:02:28,120 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:28,246 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:28,294 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:28,339 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:28,380 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:28,381 - INFO - services.task_service - Task creation requested
+2026-12-01 17:02:28,393 - INFO - services.task_service - Task creation successful
+2026-12-01 17:02:28,432 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:28,471 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:28,509 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:28,548 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:28,596 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:28,636 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:28,682 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:28,759 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:28,811 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:28,862 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:28,904 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:28,967 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:28,968 - INFO - services.task_service - Task creation requested
+2026-12-01 17:02:28,980 - INFO - services.task_service - Task creation successful
+2026-12-01 17:02:29,032 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:29,033 - INFO - services.task_service - Task creation requested
+2026-12-01 17:02:29,045 - INFO - services.task_service - Task creation successful
+2026-12-01 17:02:29,101 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:29,102 - INFO - services.task_service - Task creation requested
+2026-12-01 17:02:29,115 - INFO - services.task_service - Task creation successful
+2026-12-01 17:02:29,171 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:29,212 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:29,213 - INFO - services.task_service - Task creation requested
+2026-12-01 17:02:29,226 - INFO - services.task_service - Task creation successful
+2026-12-01 17:02:29,283 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:29,284 - INFO - services.task_service - Task creation requested
+2026-12-01 17:02:29,296 - INFO - services.task_service - Task creation successful
+2026-12-01 17:02:29,337 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:29,409 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:29,410 - INFO - services.task_service - Task creation requested
+2026-12-01 17:02:29,424 - INFO - services.task_service - Task creation successful
+2026-12-01 17:02:29,463 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:29,464 - INFO - services.task_service - Task creation requested
+2026-12-01 17:02:29,477 - INFO - services.task_service - Task creation successful
+2026-12-01 17:02:29,516 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:02:29,517 - INFO - services.task_service - Task creation requested
+2026-12-01 17:02:29,530 - INFO - services.task_service - Task creation successful
+2026-12-01 17:02:29,533 - ERROR - tm6_app - Unexpected application error
+Traceback (most recent call last):
+  File "F:\Python\Code\flask_fastapi_learning\venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "F:\Python\Code\flask_fastapi_learning\venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "F:\Python\Code\flask_fastapi_learning\task_manager6\routes\task_routes.py", line 145, in delete_task
+    deleted_task = delete_task_service(task_id)
+  File "F:\Python\Code\flask_fastapi_learning\task_manager6\services\task_service.py", line 30, in delete_task_service
+    return delete_task_by_id(task_id)
+  File "F:\Python\Code\flask_fastapi_learning\task_manager6\repositories\task_repository.py", line 159, in delete_task_by_id
+    cursor.execute(
+    ~~~~~~~~~~~~~~^
+        "DELETE FROM tasks WHERE id=? RETURNING *",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        (task_id,)
+        ^^^^^^^^^^
+    )
+    ^
+sqlite3.IntegrityError: FOREIGN KEY constraint failed
+2026-12-01 17:03:23,233 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:03:23,391 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:03:23,440 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:03:23,485 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:03:23,524 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:03:23,525 - INFO - services.task_service - Task creation requested
+2026-12-01 17:03:23,539 - INFO - services.task_service - Task creation successful
+2026-12-01 17:03:23,578 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:03:23,630 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:03:23,671 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:03:23,711 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:03:23,748 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:03:23,788 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:03:23,833 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:03:23,897 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:03:23,938 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:03:23,978 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:03:24,020 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:03:24,074 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:03:24,075 - INFO - services.task_service - Task creation requested
+2026-12-01 17:03:24,096 - INFO - services.task_service - Task creation successful
+2026-12-01 17:03:24,149 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:03:24,150 - INFO - services.task_service - Task creation requested
+2026-12-01 17:03:24,163 - INFO - services.task_service - Task creation successful
+2026-12-01 17:03:24,222 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:03:24,223 - INFO - services.task_service - Task creation requested
+2026-12-01 17:03:24,236 - INFO - services.task_service - Task creation successful
+2026-12-01 17:03:24,297 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:03:24,338 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:03:24,339 - INFO - services.task_service - Task creation requested
+2026-12-01 17:03:24,354 - INFO - services.task_service - Task creation successful
+2026-12-01 17:03:24,406 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:03:24,407 - INFO - services.task_service - Task creation requested
+2026-12-01 17:03:24,420 - INFO - services.task_service - Task creation successful
+2026-12-01 17:03:24,457 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:03:24,499 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:03:24,500 - INFO - services.task_service - Task creation requested
+2026-12-01 17:03:24,512 - INFO - services.task_service - Task creation successful
+2026-12-01 17:03:24,551 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:03:24,552 - INFO - services.task_service - Task creation requested
+2026-12-01 17:03:24,564 - INFO - services.task_service - Task creation successful
+2026-12-01 17:03:24,600 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:03:24,601 - INFO - services.task_service - Task creation requested
+2026-12-01 17:03:24,613 - INFO - services.task_service - Task creation successful
+2026-12-01 17:03:24,616 - ERROR - tm6_app - Unexpected application error
+Traceback (most recent call last):
+  File "F:\Python\Code\flask_fastapi_learning\venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "F:\Python\Code\flask_fastapi_learning\venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "F:\Python\Code\flask_fastapi_learning\task_manager6\routes\task_routes.py", line 145, in delete_task
+    deleted_task = delete_task_service(task_id)
+  File "F:\Python\Code\flask_fastapi_learning\task_manager6\services\task_service.py", line 30, in delete_task_service
+    return delete_task_by_id(task_id)
+  File "F:\Python\Code\flask_fastapi_learning\task_manager6\repositories\task_repository.py", line 159, in delete_task_by_id
+    cursor.execute(
+    ~~~~~~~~~~~~~~^
+        "DELETE FROM tasks WHERE id=? RETURNING *",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        (task_id,)
+        ^^^^^^^^^^
+    )
+    ^
+sqlite3.IntegrityError: FOREIGN KEY constraint failed
+2026-12-01 17:05:37,064 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:05:37,193 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:05:37,248 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:05:37,288 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:05:37,337 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:05:37,338 - INFO - services.task_service - Task creation requested
+2026-12-01 17:05:37,357 - INFO - services.task_service - Task creation successful
+2026-12-01 17:05:37,397 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:05:37,439 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:05:37,479 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:05:37,524 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:05:37,570 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:05:37,620 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:05:37,674 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:05:37,723 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:05:37,769 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:05:37,815 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:05:37,866 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:05:37,950 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:05:37,951 - INFO - services.task_service - Task creation requested
+2026-12-01 17:05:37,968 - INFO - services.task_service - Task creation successful
+2026-12-01 17:05:38,029 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:05:38,030 - INFO - services.task_service - Task creation requested
+2026-12-01 17:05:38,054 - INFO - services.task_service - Task creation successful
+2026-12-01 17:05:38,115 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:05:38,116 - INFO - services.task_service - Task creation requested
+2026-12-01 17:05:38,128 - INFO - services.task_service - Task creation successful
+2026-12-01 17:05:38,187 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:05:38,229 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:05:38,230 - INFO - services.task_service - Task creation requested
+2026-12-01 17:05:38,243 - INFO - services.task_service - Task creation successful
+2026-12-01 17:05:38,308 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:05:38,309 - INFO - services.task_service - Task creation requested
+2026-12-01 17:05:38,322 - INFO - services.task_service - Task creation successful
+2026-12-01 17:05:38,360 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:05:38,400 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:05:38,401 - INFO - services.task_service - Task creation requested
+2026-12-01 17:05:38,413 - INFO - services.task_service - Task creation successful
+2026-12-01 17:05:38,451 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:05:38,452 - INFO - services.task_service - Task creation requested
+2026-12-01 17:05:38,464 - INFO - services.task_service - Task creation successful
+2026-12-01 17:05:38,513 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:05:38,514 - INFO - services.task_service - Task creation requested
+2026-12-01 17:05:38,527 - INFO - services.task_service - Task creation successful
+2026-12-01 17:05:38,531 - ERROR - tm6_app - Unexpected application error
+Traceback (most recent call last):
+  File "F:\Python\Code\flask_fastapi_learning\venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "F:\Python\Code\flask_fastapi_learning\venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "F:\Python\Code\flask_fastapi_learning\task_manager6\routes\task_routes.py", line 145, in delete_task
+    deleted_task = delete_task_service(task_id)
+  File "F:\Python\Code\flask_fastapi_learning\task_manager6\services\task_service.py", line 30, in delete_task_service
+    return delete_task_by_id(task_id)
+  File "F:\Python\Code\flask_fastapi_learning\task_manager6\repositories\task_repository.py", line 159, in delete_task_by_id
+    cursor.execute(
+    ~~~~~~~~~~~~~~^
+        "DELETE FROM tasks WHERE id=? RETURNING *",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        (task_id,)
+        ^^^^^^^^^^
+    )
+    ^
+sqlite3.IntegrityError: FOREIGN KEY constraint failed
+2026-12-01 17:09:03,323 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:09:03,448 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:09:03,496 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:09:03,541 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:09:03,581 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:09:03,582 - INFO - services.task_service - Task creation requested
+2026-12-01 17:09:03,602 - INFO - services.task_service - Task creation successful
+2026-12-01 17:09:03,641 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:09:03,680 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:09:03,720 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:09:03,759 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:09:03,801 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:09:03,855 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:09:03,897 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:09:03,936 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:09:03,978 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:09:04,026 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:09:04,073 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:09:04,126 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:09:04,127 - INFO - services.task_service - Task creation requested
+2026-12-01 17:09:04,139 - INFO - services.task_service - Task creation successful
+2026-12-01 17:09:04,202 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:09:04,203 - INFO - services.task_service - Task creation requested
+2026-12-01 17:09:04,216 - INFO - services.task_service - Task creation successful
+2026-12-01 17:09:04,273 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:09:04,275 - INFO - services.task_service - Task creation requested
+2026-12-01 17:09:04,289 - INFO - services.task_service - Task creation successful
+2026-12-01 17:09:04,345 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:09:04,386 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:09:04,387 - INFO - services.task_service - Task creation requested
+2026-12-01 17:09:04,400 - INFO - services.task_service - Task creation successful
+2026-12-01 17:09:04,456 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:09:04,457 - INFO - services.task_service - Task creation requested
+2026-12-01 17:09:04,472 - INFO - services.task_service - Task creation successful
+2026-12-01 17:09:04,510 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:09:04,560 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:09:04,561 - INFO - services.task_service - Task creation requested
+2026-12-01 17:09:04,575 - INFO - services.task_service - Task creation successful
+2026-12-01 17:09:04,614 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:09:04,615 - INFO - services.task_service - Task creation requested
+2026-12-01 17:09:04,628 - INFO - services.task_service - Task creation successful
+2026-12-01 17:09:04,669 - INFO - tm6_app - Task Manager API started successfully
+2026-12-01 17:09:04,670 - INFO - services.task_service - Task creation requested
+2026-12-01 17:09:04,693 - INFO - services.task_service - Task creation successful
+2026-12-01 17:09:04,697 - ERROR - tm6_app - Unexpected application error
+Traceback (most recent call last):
+  File "F:\Python\Code\flask_fastapi_learning\venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "F:\Python\Code\flask_fastapi_learning\venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "F:\Python\Code\flask_fastapi_learning\task_manager6\routes\task_routes.py", line 145, in delete_task
+    deleted_task = delete_task_service(task_id)
+  File "F:\Python\Code\flask_fastapi_learning\task_manager6\services\task_service.py", line 30, in delete_task_service
+    return delete_task_by_id(task_id)
+  File "F:\Python\Code\flask_fastapi_learning\task_manager6\repositories\task_repository.py", line 159, in delete_task_by_id
+    cursor.execute(
+    ~~~~~~~~~~~~~~^
+        "DELETE FROM tasks WHERE id=? RETURNING *",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        (task_id,)
+        ^^^^^^^^^^
+    )
+    ^
+sqlite3.IntegrityError: FOREIGN KEY constraint failed
