@@ -1,6 +1,9 @@
+import pytest
+import routes.task_routes as task_routes
 from unittest.mock import patch
 import sqlite3
-from repositories.task_repository import get_task_history_repo
+from repositories import task_repository
+from repositories.task_repository import get_task_history_repo, row_to_task, patch_task_by_id
 
 def test_get_tasks(client):
     response = client.get("/tasks")
@@ -360,13 +363,335 @@ def test_delete_task(client):
     )
     assert response.status_code==201
     
-    id = response.json["task"]["id"]
-    print(f"id---------->{id}")
+    task_id = response.json["task"]["id"]
+    print(f"id---------->{task_id}")
 
-    response = client.delete(f"/tasks/{id}")
+    response = client.delete(f"/tasks/{task_id}")
 
-    assert response.status_code==400
+    assert response.status_code==200
     assert response.json["message"] == "Task deleted successfully"
 
-    response = client.get(f"/tasks/{id}")
+    response = client.get(f"/tasks/{task_id}")
+    assert response.status_code == 404
+
+    history = get_task_history_repo(task_id)
+    assert history == None
+
+def test_delete_nonexistent_task(client):
+    response = client.delete("/tasks/99999")
+    print(response.json)
+    assert response.status_code == 404
+    assert response.json['error']=='Resource not found'
+
+def test_row_to_task_with_none():
+    result = row_to_task(None)
+    assert result is None
+
+def test_patch_task_by_id_nonexistent(client):
+    result = patch_task_by_id(99999, "New title", "pending")
+    assert result is None
+
+
+def test_create_task_history_insert_failure(client):
+    from repositories.task_repository import create_task, get_all_tasks
+    from tm_database import get_db_connection
+    import sqlite3
+
+    connection = get_db_connection()
+
+    try:
+        connection.execute("""
+            CREATE TRIGGER fail_history_insert
+            BEFORE INSERT ON task_history
+            BEGIN
+                SELECT RAISE(ABORT, 'Simulated history insertion failure');
+            END;
+        """)
+        connection.commit()
+    finally:
+        connection.close()
+
+    try:
+        create_task("Test rollback", "pending")
+        assert False, "Expected database error was not raised"
+    except sqlite3.DatabaseError as e:
+        assert "Simulated history insertion failure" in str(e)
+
+    tasks = get_all_tasks()
+    assert not any(task["title"] == "Test rollback" for task in tasks)
+
+
+def test_get_nonexistent_task(client):
+    response = client.get("/tasks/99999")
+    assert response.status_code == 404
+
+def test_create_task_with_invalid_json_structure(client):
+    response = client.post(
+        "/tasks",
+        json=["Learn Flask"]
+    )
+
+    assert response.status_code == 400
+    assert response.json["error"] == "Invalid JSON"
+
+def test_create_task_with_empty_title(client):
+    response = client.post(
+        "/tasks",
+        json={"title": ""}
+    )
+
+    assert response.status_code == 400
+    assert response.json["error"] == "Title is invalid"
+
+
+def test_create_task_with_non_string_title(client):
+    response = client.post(
+        "/tasks",
+        json={"title": 123}
+    )
+
+    assert response.status_code == 400
+    assert response.json["error"] == "Title is invalid"
+
+
+@pytest.mark.parametrize("payload", [
+    ["Learn Flask"],
+    "Learn Flask",
+    123
+])
+def test_create_task_with_non_dict_json(client, payload):
+    response = client.post("/tasks", json=payload)
+
+    assert response.status_code == 400
+    assert response.json["error"] == "Invalid JSON"
+
+
+def test_create_task_with_malformed_json(client):
+    response = client.post(
+        "/tasks",
+        data="invalid json",
+        content_type="application/json"
+    )
+
+    assert response.status_code == 400
+    assert response.json["error"] == "Invalid JSON"
+
+
+def test_create_task_with_unsupported_field(client):
+    response = client.post(
+        "/tasks",
+        json={"title": "Learn Flask", "priority": "high"}
+    )
+
+    assert response.status_code == 400
+    assert response.json["error"] == "Unsupported fields"
+
+
+@pytest.mark.parametrize("title", ["", "   ", 123, None])
+def test_create_task_with_invalid_title(client, title):
+    response = client.post("/tasks", json={"title": title})
+
+    assert response.status_code == 400
+    assert response.json["error"] == "Title is invalid"
+
+
+def test_create_task_database_error(client, monkeypatch):
+    def mock_create_task(title):
+        raise sqlite3.OperationalError("Database error")
+
+    monkeypatch.setattr(
+        task_routes,
+        "create_task_service",
+        mock_create_task
+    )
+
+    response = client.post(
+        "/tasks",
+        json={"title": "Learn Flask"}
+    )
+
+    assert response.status_code == 500
+    assert response.json["error"] == (
+        "Unable to create task due to a database error"
+    )
+
+def test_put_task_with_malformed_json(client):
+    response = client.put(
+        "/tasks/1",
+        data="invalid json",
+        content_type="application/json"
+    )
+
+    assert response.status_code == 400
+    assert response.json["error"] == "Invalid JSON"
+
+
+@pytest.mark.parametrize("payload", [
+    ["Learn Flask", "completed"],
+    "Learn Flask",
+    123
+])
+def test_put_task_with_non_dict_json(client, payload):
+    response = client.put("/tasks/1", json=payload)
+
+    assert response.status_code == 400
+    assert response.json["error"] == "Invalid JSON"
+
+
+def test_put_task_with_unsupported_field(client):
+    response = client.put(
+        "/tasks/1",
+        json={
+            "title": "Learn Flask",
+            "status": "completed",
+            "priority": "high"
+        }
+    )
+
+    assert response.status_code == 400
+    assert response.json["error"] == "Unsupported fields"
+
+
+@pytest.mark.parametrize("title", ["", "   ", 123, None])
+def test_put_task_with_invalid_title(client, title):
+    response = client.put(
+        "/tasks/1",
+        json={"title": title, "status": "completed"}
+    )
+
+    assert response.status_code == 400
+    assert response.json["error"] == "Title is invalid"
+
+
+@pytest.mark.parametrize("status", ["", "invalid", 123, None])
+def test_put_task_with_invalid_status(client, status):
+    response = client.put(
+        "/tasks/1",
+        json={"title": "Learn Flask", "status": status}
+    )
+
+    assert response.status_code == 400
+    assert response.json["error"] == "Status is not valid"
+
+
+def test_put_task_business_rule_error(client, monkeypatch):
+    def mock_update_task(*args):
+        raise ValueError("Invalid status transition")
+
+    monkeypatch.setattr(
+        task_routes,
+        "update_task_service",
+        mock_update_task
+    )
+
+    response = client.put(
+        "/tasks/1",
+        json={"title": "Learn Flask", "status": "pending"}
+    )
+
+    assert response.status_code == 400
+    assert response.json["message"] == "Invalid status transition"
+
+
+def test_put_nonexistent_task(client):
+    response = client.put(
+        "/tasks/99999",
+        json={"title": "Learn Flask", "status": "pending"}
+    )
+
+    assert response.status_code == 404
+
+def test_patch_task_with_malformed_json(client):
+    response = client.patch(
+        "/tasks/1",
+        data="invalid json",
+        content_type="application/json"
+    )
+
+    assert response.status_code == 400
+    assert response.json["error"] == "Invalid Json"
+
+
+@pytest.mark.parametrize("payload", [
+    ["Learn Flask"],
+    "Learn Flask",
+    123
+])
+def test_patch_task_with_non_dict_json(client, payload):
+    response = client.patch("/tasks/1", json=payload)
+
+    assert response.status_code == 400
+    assert response.json["error"] == "Invalid JSON"
+
+
+def test_patch_task_with_empty_json(client):
+    response = client.patch("/tasks/1", json={})
+
+    assert response.status_code == 400
+    assert response.json["error"] == "At least one field is required"
+
+
+def test_patch_task_with_unsupported_field(client):
+    response = client.patch(
+        "/tasks/1",
+        json={"priority": "high"}
+    )
+
+    assert response.status_code == 400
+    assert response.json["error"] == "Unsupported fields"
+
+
+@pytest.mark.parametrize("title", ["", "   ", 123, None])
+def test_patch_task_with_invalid_title(client, title):
+    response = client.patch(
+        "/tasks/1",
+        json={"title": title}
+    )
+
+    assert response.status_code == 400
+    assert response.json["error"] == "Title is invalid"
+
+
+@pytest.mark.parametrize("status", ["", "invalid", 123, None])
+def test_patch_task_with_invalid_status(client, status):
+    response = client.patch(
+        "/tasks/1",
+        json={"status": status}
+    )
+
+    assert response.status_code == 400
+    assert response.json["error"] == "Status is not valid"
+
+
+def test_patch_task_business_rule_error(client, monkeypatch):
+    def mock_update_task(*args):
+        raise ValueError("Invalid status transition")
+
+    monkeypatch.setattr(
+        task_routes,
+        "update_task_service",
+        mock_update_task
+    )
+
+    response = client.patch(
+        "/tasks/1",
+        json={"status": "pending"}
+    )
+
+    assert response.status_code == 400
+    assert response.json["message"] == "Invalid status transition"
+
+
+def test_patch_nonexistent_task(client):
+    response = client.patch(
+        "/tasks/99999",
+        json={"title": "Learn Flask"}
+    )
+
+    assert response.status_code == 404
+
+
+def test_get_history_for_nonexistent_task(client):
+    response = client.get("/tasks/99999/history")
+
     assert response.status_code == 404

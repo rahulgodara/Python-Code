@@ -21,10 +21,10 @@ def client(tmp_path):
             task_id INTEGER NOT NULL,
             old_status TEXT NOT NULL,
             new_status TEXT NOT NULL,
-            FOREIGN KEY (task_id) REFERENCES tasks(id)
+            FOREIGN KEY (task_id) REFERENCES tasks(id) on delete cascade
         )
     """)
-    
+
     connection.execute("""
         INSERT INTO tasks (title, status)
         VALUES (?, ?)
