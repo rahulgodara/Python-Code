@@ -12,8 +12,9 @@ def test_get_tasks(client, auth_headers):
 
     assert response.status_code == 200
 
-def test_get_task_success(client):
-    response = client.get("/tasks/1")
+def test_get_task_success(client, auth_headers):
+    response = client.get("/tasks/1",
+        headers = auth_headers)
     print(response.json)
     assert response.status_code == 200
     assert response.json["task"]["id"] == 1
@@ -21,14 +22,16 @@ def test_get_task_success(client):
     assert response.json["task"]["title"] == 'Learn FastAPI properly'
 
 @pytest.mark.parametrize("task_id", [0, 999, 10000])
-def test_get_task_failure(client, task_id):
-    response = client.get(f"/tasks/{task_id}")
+def test_get_task_failure(client, task_id, auth_headers):
+    response = client.get(f"/tasks/{task_id}",
+        headers = auth_headers)
     assert response.status_code == 404
 
-def test_create_task_success(client):
+def test_create_task_success(client, auth_headers):
     response = client.post(
         "/tasks",
-        json={"title": "Learn pytest"}
+        json={"title": "Learn pytest"},
+        headers = auth_headers
     )
 
     print(response.json)
@@ -37,10 +40,11 @@ def test_create_task_success(client):
     assert response.json["message"] == "Task created successfully"
     assert response.json["task"]["title"] == "Learn pytest"
 
-def test_create_task_missing_title(client):
+def test_create_task_missing_title(client, auth_headers):
     response = client.post(
         "/tasks",
-        json={}
+        json={},
+        headers = auth_headers
     )
 
     print(response.json)
@@ -48,99 +52,109 @@ def test_create_task_missing_title(client):
     assert response.status_code == 400
     assert response.json["error"] == "Title is invalid"
 
-def test_create_task_empty_title(client):
+def test_create_task_empty_title(client, auth_headers):
     response = client.post(
         "/tasks",
-        json={"title": ""}
+        json={"title": ""},
+        headers = auth_headers
     )
 
     assert response.status_code == 400
     assert response.json["error"] == "Title is invalid"
 
-def test_create_task_whitespace_title(client):
+def test_create_task_whitespace_title(client, auth_headers):
     response = client.post(
         "/tasks",
-        json={"title": "     "}
+        json={"title": "     "},
+        headers = auth_headers
     )
 
     assert response.status_code == 400
     assert response.json["error"] == "Title is invalid"
 
 
-def test_create_task_invalid_json(client):
+def test_create_task_invalid_json(client, auth_headers):
     response = client.post(
         "/tasks",
         data = "This is not json",
-        content_type = "application/json"
+        content_type = "application/json",
+        headers = auth_headers
     )
 
     assert response.status_code==400
     assert response.json['error']== 'Invalid JSON'
 
-def test_create_task_json_array(client):
+def test_create_task_json_array(client, auth_headers):
     response = client.post(
         "/tasks",
-        json=["Learn pytest", "Learn Flask"]
+        json=["Learn pytest", "Learn Flask"],
+        headers = auth_headers
     )
 
     assert response.status_code==400
     assert response.json['error']== 'Invalid JSON'
 
-def test_create_task_unsupported_field(client):
+def test_create_task_unsupported_field(client, auth_headers):
     response = client.post(
         "/tasks",
-        json={"title": "a new task", "priority":"high"}
+        json={"title": "a new task", "priority":"high"},
+        headers = auth_headers
     )
     print(response.json)
     assert response.status_code==400
     assert response.json['error']== 'Unsupported fields'
 
-def test_create_task_title_number(client):
+def test_create_task_title_number(client, auth_headers):
     response = client.post(
         "/tasks",
-        json={"title": 123}
+        json={"title": 123},
+        headers = auth_headers
     )
     print(response.json)
     assert response.status_code==400
     assert response.json['error']== 'Title is invalid'
 
-def test_create_task_title_boolean(client):
+def test_create_task_title_boolean(client, auth_headers):
     response = client.post(
         "/tasks",
-        json={"title": True}
+        json={"title": True},
+        headers = auth_headers
     )
     print(response.json)
     assert response.status_code==400
     assert response.json['error']== 'Title is invalid'
 
-def test_create_task_title_null(client):
+def test_create_task_title_null(client, auth_headers):
     response = client.post(
         "/tasks",
-        json={"title": None}
+        json={"title": None},
+        headers = auth_headers
     )
     print(response.json)
     assert response.status_code==400
     assert response.json['error']== 'Title is invalid'
 
-def test_create_task_database_error(client):
+def test_create_task_database_error(client, auth_headers):
     with patch(
         "routes.task_routes.create_task_service",
         side_effect=sqlite3.Error("Database error")
     ):
         response = client.post(
             "/tasks",
-            json = {"title":"New task"}
+            json = {"title":"New task"},
+        headers = auth_headers
         )
     print(response.json)
     assert response.status_code==500
     assert response.json['error']== "Unable to create task due to a database error"
 
-def test_update_task_with_title(client):
+def test_update_task_with_title(client, auth_headers):
     old_history = get_task_history_repo(1)
     print(f"old history -->{old_history}")
     response = client.patch(
         "/tasks/1",
-        json={"title": "Learn complete pytest"}
+        json={"title": "Learn complete pytest"},
+        headers = auth_headers
     )
 
     print(response.json)
@@ -151,10 +165,11 @@ def test_update_task_with_title(client):
     assert response.json["task"]["title"] == "Learn complete pytest"
     assert old_history["history"] == new_history["history"]
 
-def test_update_task_status_creates_history(client):
+def test_update_task_status_creates_history(client, auth_headers):
     response = client.post(
         "/tasks",
-        json = {"title":"This is a new task"}
+        json = {"title":"This is a new task"},
+        headers = auth_headers
     )
     print(response.json)
     assert response.status_code==201
@@ -164,7 +179,8 @@ def test_update_task_status_creates_history(client):
     print(f"old history -->{old_history}")
     response = client.patch(
         f"/tasks/{task_id}",
-        json={"status": "in_progress"}
+        json={"status": "in_progress"},
+        headers = auth_headers
     )
     print(response.json)
     new_history = get_task_history_repo(task_id)
@@ -187,10 +203,11 @@ def test_update_task_status_creates_history(client):
     assert latest_history["old_status"] == "pending"
     assert latest_history["new_status"] == "in_progress"
 
-def test_completed_task_cannot_be_changed_to_pending(client):
+def test_completed_task_cannot_be_changed_to_pending(client, auth_headers):
     response = client.post(
         "/tasks",
-        json = {"title":"A brand new task"}
+        json = {"title":"A brand new task"},
+        headers = auth_headers
     )
     print(response.json)
     assert response.status_code==201
@@ -203,7 +220,8 @@ def test_completed_task_cannot_be_changed_to_pending(client):
     
     response = client.patch(
         f"/tasks/{task_id}",
-        json={"status": "completed"}
+        json={"status": "completed"},
+        headers = auth_headers
     )
 
     assert response.status_code==200
@@ -217,7 +235,8 @@ def test_completed_task_cannot_be_changed_to_pending(client):
 
     response = client.patch(
         f"/tasks/{task_id}",
-        json={"status": "pending"}
+        json={"status": "pending"},
+        headers = auth_headers
     )
     print("latest response ----->",response.json)
     new_history = get_task_history_repo(task_id)
@@ -231,10 +250,11 @@ def test_completed_task_cannot_be_changed_to_pending(client):
     assert new_history["status"]=="completed"
     assert new_history["history"]==completed_history["history"]
 
-def test_in_progress_task_cannot_be_changed_to_pending(client):
+def test_in_progress_task_cannot_be_changed_to_pending(client, auth_headers):
     response = client.post(
         "/tasks",
-        json = {"title":"A brand new task"}
+        json = {"title":"A brand new task"},
+        headers = auth_headers
     )
     assert response.status_code==201
     
@@ -243,7 +263,8 @@ def test_in_progress_task_cannot_be_changed_to_pending(client):
     
     response = client.patch(
         f"/tasks/{task_id}",
-        json={"status": "in_progress"}
+        json={"status": "in_progress"},
+        headers = auth_headers
     )
 
     assert response.status_code==200
@@ -258,7 +279,8 @@ def test_in_progress_task_cannot_be_changed_to_pending(client):
 
     response = client.patch(
         f"/tasks/{task_id}",
-        json={"status": "pending"}
+        json={"status": "pending"},
+        headers = auth_headers
     )
     
     new_history = get_task_history_repo(task_id)
@@ -270,18 +292,20 @@ def test_in_progress_task_cannot_be_changed_to_pending(client):
     assert new_history["status"]=="in_progress"
     assert new_history["history"]==in_progress_history["history"]
 
-def test_update_nonexistent_task(client):
+def test_update_nonexistent_task(client, auth_headers):
     response = client.patch(
         "/tasks/99999",
-        json={"status": "completed"}
+        json={"status": "completed"},
+        headers = auth_headers
     )
     assert response.status_code == 404
     assert response.json["error"] == "Task not found"
 
-def test_put_update_task(client):
+def test_put_update_task(client, auth_headers):
     response = client.post(
         "/tasks",
-        json = {"title":"A brand new task"}
+        json = {"title":"A brand new task"},
+        headers = auth_headers
     )
     assert response.status_code==201
     
@@ -289,7 +313,8 @@ def test_put_update_task(client):
 
     response = client.put(
         f"/tasks/{task_id}",
-        json={"status": "in_progress", "title":"A brand new task updated"}
+        json={"status": "in_progress", "title":"A brand new task updated"},
+        headers = auth_headers
     )
     assert response.status_code==200
     new_history = get_task_history_repo(task_id)
@@ -299,10 +324,11 @@ def test_put_update_task(client):
     assert latest_history["new_status"]=="in_progress"
     assert latest_history["old_status"] == "pending"
 
-def test_put_without_status(client):
+def test_put_without_status(client, auth_headers):
     response = client.post(
         "/tasks",
-        json = {"title":"A brand new task"}
+        json = {"title":"A brand new task"},
+        headers = auth_headers
     )
     assert response.status_code==201
     
@@ -310,25 +336,28 @@ def test_put_without_status(client):
 
     response = client.put(
         f"/tasks/{task_id}",
-        json={"title":"A brand new task updated again"}
+        json={"title":"A brand new task updated again"},
+        headers = auth_headers
     )
     assert response.status_code==400
     assert response.json["error"] == "Status is not valid"
 
 
-def test_put_nonexistent_task(client):
+def test_put_nonexistent_task(client, auth_headers):
     # Nonexistent task
     response = client.put(
         "/tasks/99999",
-        json={"status": "in_progress", "title":"A brand new task updated"}
+        json={"status": "in_progress", "title":"A brand new task updated"},
+        headers = auth_headers
     )
     assert response.status_code == 404
     assert response.json["error"] == "Task not found"
 
-def test_put_with_unsupported_field(client):
+def test_put_with_unsupported_field(client, auth_headers):
     response = client.post(
         "/tasks",
-        json = {"title":"A brand new task"}
+        json = {"title":"A brand new task"},
+        headers = auth_headers
     )
     assert response.status_code==201
     
@@ -336,15 +365,17 @@ def test_put_with_unsupported_field(client):
 
     response = client.put(
         f"/tasks/{task_id}",
-        json={"title":"A brand new task updated again", "progress":"zero"}
+        json={"title":"A brand new task updated again", "progress":"zero"},
+        headers = auth_headers
     )
     assert response.status_code==400
     assert response.json["error"] == "Unsupported fields"
 
-def test_put_with_invalid_json(client):
+def test_put_with_invalid_json(client, auth_headers):
     response = client.post(
         "/tasks",
-        json = {"title":"A brand new task"}
+        json = {"title":"A brand new task"},
+        headers = auth_headers
     )
     assert response.status_code==201
     
@@ -353,35 +384,40 @@ def test_put_with_invalid_json(client):
     response = client.put(
         f"/tasks/{task_id}",
         data = "This is not json",
-        content_type = "application/json"
+        content_type = "application/json",
+        headers = auth_headers
     )
     assert response.status_code==400
     assert response.json["error"] == "Invalid JSON"
 
 
-def test_delete_task(client):
+def test_delete_task(client, auth_headers):
     response = client.post(
         "/tasks",
-        json = {"title":"A brand new task"}
+        json = {"title":"A brand new task"},
+        headers = auth_headers
     )
     assert response.status_code==201
     
     task_id = response.json["task"]["id"]
     print(f"id---------->{task_id}")
 
-    response = client.delete(f"/tasks/{task_id}")
+    response = client.delete(f"/tasks/{task_id}",
+        headers = auth_headers)
 
     assert response.status_code==200
     assert response.json["message"] == "Task deleted successfully"
 
-    response = client.get(f"/tasks/{task_id}")
+    response = client.get(f"/tasks/{task_id}",
+        headers = auth_headers)
     assert response.status_code == 404
 
     history = get_task_history_repo(task_id)
     assert history == None
 
-def test_delete_nonexistent_task(client):
-    response = client.delete("/tasks/99999")
+def test_delete_nonexistent_task(client, auth_headers):
+    response = client.delete("/tasks/99999",
+        headers = auth_headers)
     print(response.json)
     assert response.status_code == 404
     assert response.json['error']=='Resource not found'
@@ -391,7 +427,7 @@ def test_row_to_task_with_none():
     assert result is None
 
 def test_patch_task_by_id_nonexistent(client):
-    result = update_task_by_id(99999, "New title", "pending")
+    result = update_task_by_id(99999, "New title", "pending", 1)
     assert result is None
 
 
@@ -411,7 +447,7 @@ def test_create_task_history_insert_failure(client):
         connection.close()
 
     try:
-        create_task("Test rollback", "pending")
+        create_task("Test rollback", "pending", 1)
         assert False, "Expected database error was not raised"
     except sqlite3.DatabaseError as e:
         assert "Simulated history insertion failure" in str(e)
@@ -420,33 +456,37 @@ def test_create_task_history_insert_failure(client):
     assert not any(task["title"] == "Test rollback" for task in tasks)
 
 
-def test_get_nonexistent_task(client):
-    response = client.get("/tasks/99999")
+def test_get_nonexistent_task(client, auth_headers):
+    response = client.get("/tasks/99999",
+        headers = auth_headers)
     assert response.status_code == 404
 
-def test_create_task_with_invalid_json_structure(client):
+def test_create_task_with_invalid_json_structure(client, auth_headers):
     response = client.post(
         "/tasks",
-        json=["Learn Flask"]
+        json=["Learn Flask"],
+        headers = auth_headers
     )
 
     assert response.status_code == 400
     assert response.json["error"] == "Invalid JSON"
 
-def test_create_task_with_empty_title(client):
+def test_create_task_with_empty_title(client, auth_headers):
     response = client.post(
         "/tasks",
-        json={"title": ""}
+        json={"title": ""},
+        headers = auth_headers
     )
 
     assert response.status_code == 400
     assert response.json["error"] == "Title is invalid"
 
 
-def test_create_task_with_non_string_title(client):
+def test_create_task_with_non_string_title(client, auth_headers):
     response = client.post(
         "/tasks",
-        json={"title": 123}
+        json={"title": 123},
+        headers = auth_headers
     )
 
     assert response.status_code == 400
@@ -458,28 +498,31 @@ def test_create_task_with_non_string_title(client):
     "Learn Flask",
     123
 ])
-def test_create_task_with_non_dict_json(client, payload):
-    response = client.post("/tasks", json=payload)
+def test_create_task_with_non_dict_json(client, payload, auth_headers):
+    response = client.post("/tasks", json=payload,
+        headers = auth_headers)
 
     assert response.status_code == 400
     assert response.json["error"] == "Invalid JSON"
 
 
-def test_create_task_with_malformed_json(client):
+def test_create_task_with_malformed_json(client, auth_headers):
     response = client.post(
         "/tasks",
         data="invalid json",
-        content_type="application/json"
+        content_type="application/json",
+        headers = auth_headers
     )
 
     assert response.status_code == 400
     assert response.json["error"] == "Invalid JSON"
 
 
-def test_create_task_with_unsupported_field(client):
+def test_create_task_with_unsupported_field(client, auth_headers):
     response = client.post(
         "/tasks",
-        json={"title": "Learn Flask", "priority": "high"}
+        json={"title": "Learn Flask", "priority": "high"},
+        headers = auth_headers
     )
 
     assert response.status_code == 400
@@ -487,14 +530,16 @@ def test_create_task_with_unsupported_field(client):
 
 
 @pytest.mark.parametrize("title", ["", "   ", 123, None])
-def test_create_task_with_invalid_title(client, title):
-    response = client.post("/tasks", json={"title": title})
+def test_create_task_with_invalid_title(client, title, auth_headers):
+    response = client.post("/tasks", 
+                json={"title": title},
+                headers = auth_headers)
 
     assert response.status_code == 400
     assert response.json["error"] == "Title is invalid"
 
 
-def test_create_task_database_error(client, monkeypatch):
+def test_create_task_database_error(client, monkeypatch, auth_headers):
     def mock_create_task(title):
         raise sqlite3.OperationalError("Database error")
 
@@ -506,7 +551,8 @@ def test_create_task_database_error(client, monkeypatch):
 
     response = client.post(
         "/tasks",
-        json={"title": "Learn Flask"}
+        json={"title": "Learn Flask"},
+        headers = auth_headers
     )
 
     assert response.status_code == 500
@@ -514,11 +560,12 @@ def test_create_task_database_error(client, monkeypatch):
         "Unable to create task due to a database error"
     )
 
-def test_put_task_with_malformed_json(client):
+def test_put_task_with_malformed_json(client, auth_headers):
     response = client.put(
         "/tasks/1",
         data="invalid json",
-        content_type="application/json"
+        content_type="application/json",
+        headers = auth_headers
     )
 
     assert response.status_code == 400
@@ -530,21 +577,23 @@ def test_put_task_with_malformed_json(client):
     "Learn Flask",
     123
 ])
-def test_put_task_with_non_dict_json(client, payload):
-    response = client.put("/tasks/1", json=payload)
+def test_put_task_with_non_dict_json(client, payload, auth_headers):
+    response = client.put("/tasks/1", json=payload,
+        headers = auth_headers)
 
     assert response.status_code == 400
     assert response.json["error"] == "Invalid JSON"
 
 
-def test_put_task_with_unsupported_field(client):
+def test_put_task_with_unsupported_field(client, auth_headers):
     response = client.put(
         "/tasks/1",
         json={
             "title": "Learn Flask",
             "status": "completed",
             "priority": "high"
-        }
+        },
+        headers = auth_headers
     )
 
     assert response.status_code == 400
@@ -552,10 +601,11 @@ def test_put_task_with_unsupported_field(client):
 
 
 @pytest.mark.parametrize("title", ["", "   ", 123, None])
-def test_put_task_with_invalid_title(client, title):
+def test_put_task_with_invalid_title(client, title, auth_headers):
     response = client.put(
         "/tasks/1",
-        json={"title": title, "status": "completed"}
+        json={"title": title, "status": "completed"},
+        headers = auth_headers
     )
 
     assert response.status_code == 400
@@ -563,17 +613,18 @@ def test_put_task_with_invalid_title(client, title):
 
 
 @pytest.mark.parametrize("status", ["", "invalid", 123, None])
-def test_put_task_with_invalid_status(client, status):
+def test_put_task_with_invalid_status(client, status, auth_headers):
     response = client.put(
         "/tasks/1",
-        json={"title": "Learn Flask", "status": status}
+        json={"title": "Learn Flask", "status": status},
+        headers = auth_headers
     )
 
     assert response.status_code == 400
     assert response.json["error"] == "Status is not valid"
 
 
-def test_put_task_business_rule_error(client, monkeypatch):
+def test_put_task_business_rule_error(client, monkeypatch, auth_headers):
     def mock_update_task(*args):
         raise ValueError("Invalid status transition")
 
@@ -585,26 +636,29 @@ def test_put_task_business_rule_error(client, monkeypatch):
 
     response = client.put(
         "/tasks/1",
-        json={"title": "Learn Flask", "status": "pending"}
+        json={"title": "Learn Flask", "status": "pending"},
+        headers = auth_headers
     )
 
     assert response.status_code == 400
     assert response.json["message"] == "Invalid status transition"
 
 
-def test_put_nonexistent_task(client):
+def test_put_nonexistent_task(client, auth_headers):
     response = client.put(
         "/tasks/99999",
-        json={"title": "Learn Flask", "status": "pending"}
+        json={"title": "Learn Flask", "status": "pending"},
+        headers = auth_headers
     )
 
     assert response.status_code == 404
 
-def test_patch_task_with_malformed_json(client):
+def test_patch_task_with_malformed_json(client, auth_headers):
     response = client.patch(
         "/tasks/1",
         data="invalid json",
-        content_type="application/json"
+        content_type="application/json",
+        headers = auth_headers
     )
 
     assert response.status_code == 400
@@ -616,24 +670,27 @@ def test_patch_task_with_malformed_json(client):
     "Learn Flask",
     123
 ])
-def test_patch_task_with_non_dict_json(client, payload):
-    response = client.patch("/tasks/1", json=payload)
+def test_patch_task_with_non_dict_json(client, payload, auth_headers):
+    response = client.patch("/tasks/1", json=payload,
+        headers = auth_headers)
 
     assert response.status_code == 400
     assert response.json["error"] == "Invalid JSON"
 
 
-def test_patch_task_with_empty_json(client):
-    response = client.patch("/tasks/1", json={})
+def test_patch_task_with_empty_json(client, auth_headers):
+    response = client.patch("/tasks/1", json={},
+        headers = auth_headers)
 
     assert response.status_code == 400
     assert response.json["error"] == "At least one field is required"
 
 
-def test_patch_task_with_unsupported_field(client):
+def test_patch_task_with_unsupported_field(client, auth_headers):
     response = client.patch(
         "/tasks/1",
-        json={"priority": "high"}
+        json={"priority": "high"},
+        headers = auth_headers
     )
 
     assert response.status_code == 400
@@ -641,10 +698,11 @@ def test_patch_task_with_unsupported_field(client):
 
 
 @pytest.mark.parametrize("title", ["", "   ", 123, None])
-def test_patch_task_with_invalid_title(client, title):
+def test_patch_task_with_invalid_title(client, title, auth_headers):
     response = client.patch(
         "/tasks/1",
-        json={"title": title}
+        json={"title": title},
+        headers = auth_headers
     )
 
     assert response.status_code == 400
@@ -652,17 +710,18 @@ def test_patch_task_with_invalid_title(client, title):
 
 
 @pytest.mark.parametrize("status", ["", "invalid", 123, None, "done", "pending123"])
-def test_patch_task_with_invalid_status(client, status):
+def test_patch_task_with_invalid_status(client, status, auth_headers):
     response = client.patch(
         "/tasks/1",
-        json={"status": status}
+        json={"status": status},
+        headers = auth_headers
     )
 
     assert response.status_code == 400
     assert response.json["error"] == "Status is not valid"
 
 
-def test_patch_task_business_rule_error(client, monkeypatch):
+def test_patch_task_business_rule_error(client, monkeypatch, auth_headers):
     def mock_update_task(*args):
         raise ValueError("Invalid status transition")
 
@@ -674,23 +733,26 @@ def test_patch_task_business_rule_error(client, monkeypatch):
 
     response = client.patch(
         "/tasks/1",
-        json={"status": "pending"}
+        json={"status": "pending"},
+        headers = auth_headers
     )
 
     assert response.status_code == 400
     assert response.json["message"] == "Invalid status transition"
 
 
-def test_patch_nonexistent_task(client):
+def test_patch_nonexistent_task(client, auth_headers):
     response = client.patch(
         "/tasks/99999",
-        json={"title": "Learn Flask"}
+        json={"title": "Learn Flask"},
+        headers = auth_headers
     )
 
     assert response.status_code == 404
 
 
-def test_get_history_for_nonexistent_task(client):
-    response = client.get("/tasks/99999/history")
+def test_get_history_for_nonexistent_task(client, auth_headers):
+    response = client.get("/tasks/99999/history",
+        headers = auth_headers)
 
     assert response.status_code == 404

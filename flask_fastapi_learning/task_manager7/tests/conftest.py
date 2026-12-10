@@ -1,5 +1,5 @@
 import pytest
-from task_manager7.tm7_app import create_app
+from tm7_app import create_app
 import sqlite3
 from services.user_service import register_user
 
@@ -29,9 +29,9 @@ def client(tmp_path):
     """)
 
     connection.execute("""
-        INSERT INTO tasks (title, status)
-        VALUES (?, ?)
-    """, ("Learn FastAPI properly", "completed"))
+        INSERT INTO tasks (title, status, user_id)
+        VALUES (?, ?, ?)
+    """, ("Learn FastAPI properly", "completed", 1))
 
     connection.execute("""
         CREATE TABLE IF NOT EXISTS users (
