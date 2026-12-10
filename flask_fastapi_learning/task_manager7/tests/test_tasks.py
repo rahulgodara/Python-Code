@@ -148,8 +148,8 @@ def test_create_task_database_error(client, auth_headers):
     assert response.status_code==500
     assert response.json['error']== "Unable to create task due to a database error"
 
-def test_update_task_with_title(client, auth_headers):
-    old_history = get_task_history_repo(1)
+def test_update_task_with_title(client, auth_headers, user_id):
+    old_history = get_task_history_repo(1, user_id)
     print(f"old history -->{old_history}")
     response = client.patch(
         "/tasks/1",
@@ -158,14 +158,14 @@ def test_update_task_with_title(client, auth_headers):
     )
 
     print(response.json)
-    new_history = get_task_history_repo(1)
+    new_history = get_task_history_repo(1, user_id)
     print(f"new history -->{new_history}")
     assert response.status_code == 200
     assert response.json["message"] == "Task updated successfully"
     assert response.json["task"]["title"] == "Learn complete pytest"
     assert old_history["history"] == new_history["history"]
 
-def test_update_task_status_creates_history(client, auth_headers):
+def test_update_task_status_creates_history(client, auth_headers, user_id):
     response = client.post(
         "/tasks",
         json = {"title":"This is a new task"},
@@ -175,7 +175,7 @@ def test_update_task_status_creates_history(client, auth_headers):
     assert response.status_code==201
     task_id = response.json["task"]["id"]
     print(f"id -------------{task_id}")
-    old_history = get_task_history_repo(task_id)
+    old_history = get_task_history_repo(task_id, user_id)
     print(f"old history -->{old_history}")
     response = client.patch(
         f"/tasks/{task_id}",
@@ -183,7 +183,7 @@ def test_update_task_status_creates_history(client, auth_headers):
         headers = auth_headers
     )
     print(response.json)
-    new_history = get_task_history_repo(task_id)
+    new_history = get_task_history_repo(task_id, user_id)
     print(f"new history -->{new_history}")
     assert response.status_code == 200
     assert response.json["message"] == "Task updated successfully"
@@ -203,7 +203,7 @@ def test_update_task_status_creates_history(client, auth_headers):
     assert latest_history["old_status"] == "pending"
     assert latest_history["new_status"] == "in_progress"
 
-def test_completed_task_cannot_be_changed_to_pending(client, auth_headers):
+def test_completed_task_cannot_be_changed_to_pending(client, auth_headers, user_id):
     response = client.post(
         "/tasks",
         json = {"title":"A brand new task"},
@@ -215,7 +215,7 @@ def test_completed_task_cannot_be_changed_to_pending(client, auth_headers):
     task_id = response.json["task"]["id"]
     print(f"id -------------{task_id}")
     
-    old_history = get_task_history_repo(task_id)
+    old_history = get_task_history_repo(task_id, user_id)
     print(f"old history -->{old_history}")
     
     response = client.patch(
@@ -226,7 +226,7 @@ def test_completed_task_cannot_be_changed_to_pending(client, auth_headers):
 
     assert response.status_code==200
     
-    completed_history = get_task_history_repo(task_id)
+    completed_history = get_task_history_repo(task_id, user_id)
     assert len(completed_history["history"]) == len(old_history["history"]) + 1
     latest_history = completed_history["history"][-1]
 
@@ -239,7 +239,7 @@ def test_completed_task_cannot_be_changed_to_pending(client, auth_headers):
         headers = auth_headers
     )
     print("latest response ----->",response.json)
-    new_history = get_task_history_repo(task_id)
+    new_history = get_task_history_repo(task_id, user_id)
 
     assert response.status_code == 400
     assert response.json["error"] == "Completed task cannot move back backwards"
@@ -250,7 +250,7 @@ def test_completed_task_cannot_be_changed_to_pending(client, auth_headers):
     assert new_history["status"]=="completed"
     assert new_history["history"]==completed_history["history"]
 
-def test_in_progress_task_cannot_be_changed_to_pending(client, auth_headers):
+def test_in_progress_task_cannot_be_changed_to_pending(client, auth_headers, user_id):
     response = client.post(
         "/tasks",
         json = {"title":"A brand new task"},
@@ -259,7 +259,7 @@ def test_in_progress_task_cannot_be_changed_to_pending(client, auth_headers):
     assert response.status_code==201
     
     task_id = response.json["task"]["id"]
-    old_history = get_task_history_repo(task_id)
+    old_history = get_task_history_repo(task_id, user_id)
     
     response = client.patch(
         f"/tasks/{task_id}",
@@ -269,7 +269,7 @@ def test_in_progress_task_cannot_be_changed_to_pending(client, auth_headers):
 
     assert response.status_code==200
     
-    in_progress_history = get_task_history_repo(task_id)
+    in_progress_history = get_task_history_repo(task_id, user_id)
     assert len(in_progress_history["history"]) == len(old_history["history"]) + 1
     
     latest_history = in_progress_history["history"][-1]
@@ -283,7 +283,7 @@ def test_in_progress_task_cannot_be_changed_to_pending(client, auth_headers):
         headers = auth_headers
     )
     
-    new_history = get_task_history_repo(task_id)
+    new_history = get_task_history_repo(task_id, user_id)
 
     assert response.status_code == 400
     assert response.json["error"] == "In_progress task cannot move back to pending"
@@ -301,7 +301,7 @@ def test_update_nonexistent_task(client, auth_headers):
     assert response.status_code == 404
     assert response.json["error"] == "Task not found"
 
-def test_put_update_task(client, auth_headers):
+def test_put_update_task(client, auth_headers, user_id):
     response = client.post(
         "/tasks",
         json = {"title":"A brand new task"},
@@ -317,7 +317,7 @@ def test_put_update_task(client, auth_headers):
         headers = auth_headers
     )
     assert response.status_code==200
-    new_history = get_task_history_repo(task_id)
+    new_history = get_task_history_repo(task_id, user_id)
     latest_history = new_history["history"][-1]
     assert response.json["task"]["title"]=="A brand new task updated"
     assert response.json["task"]["status"]=="in_progress"
@@ -391,7 +391,7 @@ def test_put_with_invalid_json(client, auth_headers):
     assert response.json["error"] == "Invalid JSON"
 
 
-def test_delete_task(client, auth_headers):
+def test_delete_task(client, auth_headers, user_id):
     response = client.post(
         "/tasks",
         json = {"title":"A brand new task"},
@@ -412,7 +412,7 @@ def test_delete_task(client, auth_headers):
         headers = auth_headers)
     assert response.status_code == 404
 
-    history = get_task_history_repo(task_id)
+    history = get_task_history_repo(task_id, user_id)
     assert history == None
 
 def test_delete_nonexistent_task(client, auth_headers):
@@ -426,12 +426,12 @@ def test_row_to_task_with_none():
     result = row_to_task(None)
     assert result is None
 
-def test_patch_task_by_id_nonexistent(client):
-    result = update_task_by_id(99999, "New title", "pending", 1)
+def test_patch_task_by_id_nonexistent(client, user_id):
+    result = update_task_by_id(99999, "New title", "pending", user_id)
     assert result is None
 
 
-def test_create_task_history_insert_failure(client):
+def test_create_task_history_insert_failure(client, user_id):
     connection = get_db_connection()
 
     try:
@@ -447,7 +447,7 @@ def test_create_task_history_insert_failure(client):
         connection.close()
 
     try:
-        create_task("Test rollback", "pending", 1)
+        create_task("Test rollback", "pending", user_id)
         assert False, "Expected database error was not raised"
     except sqlite3.DatabaseError as e:
         assert "Simulated history insertion failure" in str(e)
@@ -539,8 +539,8 @@ def test_create_task_with_invalid_title(client, title, auth_headers):
     assert response.json["error"] == "Title is invalid"
 
 
-def test_create_task_database_error(client, monkeypatch, auth_headers):
-    def mock_create_task(title):
+def test_create_task_database_error(client, monkeypatch, auth_headers, user_id):
+    def mock_create_task(title, user_id):
         raise sqlite3.OperationalError("Database error")
 
     monkeypatch.setattr(

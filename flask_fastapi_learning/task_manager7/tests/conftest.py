@@ -57,13 +57,16 @@ def client(tmp_path):
     # return app.test_client()
 
 @pytest.fixture
-def auth_headers(client):
-    register_user(
+def test_user():
+    return register_user(
         "testuser",
         "testuser@test.com",
         "password123"
     )
 
+
+@pytest.fixture
+def auth_headers(client, test_user):
     response = client.post(
         "/auth/login",
         json={
@@ -77,3 +80,7 @@ def auth_headers(client):
     return {
         "Authorization": f"Bearer {token}"
     }
+
+@pytest.fixture
+def user_id(test_user):
+    return test_user
