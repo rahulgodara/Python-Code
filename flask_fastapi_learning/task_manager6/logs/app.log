@@ -3065,3 +3065,1692 @@ sqlite3.IntegrityError: Simulated history insertion failure
 2026-12-02 12:21:30,551 - INFO - tm6_app - Task Manager API started successfully
 2026-12-02 12:21:30,599 - INFO - tm6_app - Task Manager API started successfully
 2026-12-02 12:21:30,654 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:30,190 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:30,767 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:30,864 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:30,931 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:30,987 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:31,048 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:31,101 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:31,104 - INFO - services.task_service - Task creation requested
+2026-12-08 12:34:31,118 - INFO - services.task_service - Task creation successful
+2026-12-08 12:34:31,169 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:31,215 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:31,269 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:31,321 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:31,374 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:31,421 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:31,467 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:31,511 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:31,554 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:31,599 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:31,646 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:31,710 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:31,712 - INFO - services.task_service - Task creation requested
+2026-12-08 12:34:31,727 - INFO - services.task_service - Task creation successful
+2026-12-08 12:34:31,797 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:31,799 - INFO - services.task_service - Task creation requested
+2026-12-08 12:34:31,813 - INFO - services.task_service - Task creation successful
+2026-12-08 12:34:31,886 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:31,888 - INFO - services.task_service - Task creation requested
+2026-12-08 12:34:31,901 - INFO - services.task_service - Task creation successful
+2026-12-08 12:34:31,974 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:32,022 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:32,024 - INFO - services.task_service - Task creation requested
+2026-12-08 12:34:32,038 - INFO - services.task_service - Task creation successful
+2026-12-08 12:34:32,111 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:32,113 - INFO - services.task_service - Task creation requested
+2026-12-08 12:34:32,130 - INFO - services.task_service - Task creation successful
+2026-12-08 12:34:32,178 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:32,232 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:32,235 - INFO - services.task_service - Task creation requested
+2026-12-08 12:34:32,248 - INFO - services.task_service - Task creation successful
+2026-12-08 12:34:32,304 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:32,306 - INFO - services.task_service - Task creation requested
+2026-12-08 12:34:32,332 - INFO - services.task_service - Task creation successful
+2026-12-08 12:34:32,380 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:32,382 - INFO - services.task_service - Task creation requested
+2026-12-08 12:34:32,395 - INFO - services.task_service - Task creation successful
+2026-12-08 12:34:32,458 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:32,507 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:32,555 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:32,573 - ERROR - repositories.task_repository - Error while creating task
+Traceback (most recent call last):
+  File "F:\Python\Code\flask_fastapi_learning\task_manager6\repositories\task_repository.py", line 64, in create_task
+    cursor.execute(
+    ~~~~~~~~~~~~~~^
+        """
+        ^^^
+    ...<4 lines>...
+        (task_id, "None", status)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+sqlite3.IntegrityError: Simulated history insertion failure
+2026-12-08 12:34:32,623 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:32,681 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:32,728 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:32,775 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:32,824 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:32,871 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:32,917 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:32,964 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:33,010 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:33,056 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:33,104 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:33,155 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:33,201 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:33,247 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:33,294 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:33,344 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:33,400 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:33,448 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:33,500 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:33,549 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:33,600 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:33,649 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:33,695 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:33,746 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:33,798 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:33,852 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:33,902 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:33,950 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:33,999 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:34,045 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:34,100 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:34,148 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:34,197 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:34,244 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:34,292 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:34,338 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:34,383 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:34,431 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:34,488 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:34,536 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:34,585 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:34,633 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:34,682 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:34:34,736 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:12,912 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:13,236 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:13,303 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:13,353 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:13,404 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:13,456 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:13,505 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:13,507 - INFO - services.task_service - Task creation requested
+2026-12-08 12:54:13,520 - INFO - services.task_service - Task creation successful
+2026-12-08 12:54:13,571 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:13,617 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:13,663 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:13,714 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:13,770 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:13,826 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:13,880 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:13,929 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:13,983 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:14,034 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:14,085 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:14,152 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:14,154 - INFO - services.task_service - Task creation requested
+2026-12-08 12:54:14,189 - INFO - services.task_service - Task creation successful
+2026-12-08 12:54:14,261 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:14,264 - INFO - services.task_service - Task creation requested
+2026-12-08 12:54:14,279 - INFO - services.task_service - Task creation successful
+2026-12-08 12:54:14,352 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:14,355 - INFO - services.task_service - Task creation requested
+2026-12-08 12:54:14,369 - INFO - services.task_service - Task creation successful
+2026-12-08 12:54:14,437 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:14,490 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:14,492 - INFO - services.task_service - Task creation requested
+2026-12-08 12:54:14,506 - INFO - services.task_service - Task creation successful
+2026-12-08 12:54:14,574 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:14,577 - INFO - services.task_service - Task creation requested
+2026-12-08 12:54:14,594 - INFO - services.task_service - Task creation successful
+2026-12-08 12:54:14,647 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:14,701 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:14,704 - INFO - services.task_service - Task creation requested
+2026-12-08 12:54:14,718 - INFO - services.task_service - Task creation successful
+2026-12-08 12:54:14,772 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:14,775 - INFO - services.task_service - Task creation requested
+2026-12-08 12:54:14,789 - INFO - services.task_service - Task creation successful
+2026-12-08 12:54:14,843 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:14,846 - INFO - services.task_service - Task creation requested
+2026-12-08 12:54:14,861 - INFO - services.task_service - Task creation successful
+2026-12-08 12:54:14,941 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:14,993 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:15,040 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:15,056 - ERROR - repositories.task_repository - Error while creating task
+Traceback (most recent call last):
+  File "F:\Python\Code\flask_fastapi_learning\task_manager6\repositories\task_repository.py", line 64, in create_task
+    cursor.execute(
+    ~~~~~~~~~~~~~~^
+        """
+        ^^^
+    ...<4 lines>...
+        (task_id, "None", status)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+sqlite3.IntegrityError: Simulated history insertion failure
+2026-12-08 12:54:15,108 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:15,159 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:15,208 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:15,258 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:15,303 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:15,452 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:15,512 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:15,571 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:15,629 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:15,674 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:15,720 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:15,765 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:15,810 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:15,854 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:15,901 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:15,949 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:15,994 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:16,039 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:16,085 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:16,131 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:16,180 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:16,235 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:16,286 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:16,333 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:16,379 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:16,431 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:16,476 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:16,522 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:16,573 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:16,620 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:16,665 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:16,711 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:16,756 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:16,804 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:16,849 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:16,895 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:16,946 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:16,995 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:17,042 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:17,089 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:17,140 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:17,186 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:17,236 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:17,283 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:43,956 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:44,267 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:44,337 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:44,385 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:44,432 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:44,480 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:44,532 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:44,534 - INFO - services.task_service - Task creation requested
+2026-12-08 12:54:44,547 - INFO - services.task_service - Task creation successful
+2026-12-08 12:54:44,595 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:44,639 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:44,685 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:44,735 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:44,783 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:44,833 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:44,880 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:44,938 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:44,987 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:45,047 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:45,095 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:45,158 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:45,160 - INFO - services.task_service - Task creation requested
+2026-12-08 12:54:45,174 - INFO - services.task_service - Task creation successful
+2026-12-08 12:54:45,243 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:45,245 - INFO - services.task_service - Task creation requested
+2026-12-08 12:54:45,259 - INFO - services.task_service - Task creation successful
+2026-12-08 12:54:45,323 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:45,325 - INFO - services.task_service - Task creation requested
+2026-12-08 12:54:45,342 - INFO - services.task_service - Task creation successful
+2026-12-08 12:54:45,413 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:45,462 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:45,464 - INFO - services.task_service - Task creation requested
+2026-12-08 12:54:45,477 - INFO - services.task_service - Task creation successful
+2026-12-08 12:54:45,537 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:45,539 - INFO - services.task_service - Task creation requested
+2026-12-08 12:54:45,552 - INFO - services.task_service - Task creation successful
+2026-12-08 12:54:45,600 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:45,652 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:45,654 - INFO - services.task_service - Task creation requested
+2026-12-08 12:54:45,667 - INFO - services.task_service - Task creation successful
+2026-12-08 12:54:45,713 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:45,715 - INFO - services.task_service - Task creation requested
+2026-12-08 12:54:45,736 - INFO - services.task_service - Task creation successful
+2026-12-08 12:54:45,786 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:45,788 - INFO - services.task_service - Task creation requested
+2026-12-08 12:54:45,802 - INFO - services.task_service - Task creation successful
+2026-12-08 12:54:45,866 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:45,916 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:45,969 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:45,985 - ERROR - repositories.task_repository - Error while creating task
+Traceback (most recent call last):
+  File "F:\Python\Code\flask_fastapi_learning\task_manager6\repositories\task_repository.py", line 64, in create_task
+    cursor.execute(
+    ~~~~~~~~~~~~~~^
+        """
+        ^^^
+    ...<4 lines>...
+        (task_id, "None", status)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+sqlite3.IntegrityError: Simulated history insertion failure
+2026-12-08 12:54:46,037 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:46,093 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:46,143 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:46,192 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:46,239 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:46,287 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:46,334 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:46,380 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:46,426 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:46,475 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:46,522 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:46,574 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:46,622 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:46,672 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:46,722 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:46,771 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:46,818 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:46,866 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:46,923 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:46,971 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:47,020 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:47,071 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:47,119 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:47,166 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:47,215 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:47,265 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:47,313 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:47,359 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:47,418 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:47,469 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:47,516 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:47,564 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:47,625 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:47,685 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:47,737 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:47,788 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:47,836 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:47,893 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:47,945 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:47,999 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:48,049 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:48,098 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:48,155 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 12:54:48,205 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:48,724 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:49,170 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:49,237 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:49,288 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:49,340 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:49,394 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:49,443 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:49,445 - INFO - services.task_service - Task creation requested
+2026-12-08 13:00:49,459 - INFO - services.task_service - Task creation successful
+2026-12-08 13:00:49,506 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:49,557 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:49,608 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:49,659 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:49,713 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:49,764 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:49,818 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:49,871 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:49,925 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:49,977 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:50,030 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:50,105 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:50,107 - INFO - services.task_service - Task creation requested
+2026-12-08 13:00:50,122 - INFO - services.task_service - Task creation successful
+2026-12-08 13:00:50,191 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:50,194 - INFO - services.task_service - Task creation requested
+2026-12-08 13:00:50,209 - INFO - services.task_service - Task creation successful
+2026-12-08 13:00:50,282 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:50,285 - INFO - services.task_service - Task creation requested
+2026-12-08 13:00:50,300 - INFO - services.task_service - Task creation successful
+2026-12-08 13:00:50,370 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:50,419 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:50,422 - INFO - services.task_service - Task creation requested
+2026-12-08 13:00:50,436 - INFO - services.task_service - Task creation successful
+2026-12-08 13:00:50,498 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:50,500 - INFO - services.task_service - Task creation requested
+2026-12-08 13:00:50,514 - INFO - services.task_service - Task creation successful
+2026-12-08 13:00:50,561 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:50,611 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:50,613 - INFO - services.task_service - Task creation requested
+2026-12-08 13:00:50,626 - INFO - services.task_service - Task creation successful
+2026-12-08 13:00:50,672 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:50,674 - INFO - services.task_service - Task creation requested
+2026-12-08 13:00:50,690 - INFO - services.task_service - Task creation successful
+2026-12-08 13:00:50,738 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:50,740 - INFO - services.task_service - Task creation requested
+2026-12-08 13:00:50,757 - INFO - services.task_service - Task creation successful
+2026-12-08 13:00:50,821 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:50,878 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:50,926 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:50,944 - ERROR - repositories.task_repository - Error while creating task
+Traceback (most recent call last):
+  File "F:\Python\Code\flask_fastapi_learning\task_manager6\repositories\task_repository.py", line 64, in create_task
+    cursor.execute(
+    ~~~~~~~~~~~~~~^
+        """
+        ^^^
+    ...<4 lines>...
+        (task_id, "None", status)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+sqlite3.IntegrityError: Simulated history insertion failure
+2026-12-08 13:00:50,998 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:51,048 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:51,095 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:51,146 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:51,196 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:51,247 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:51,296 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:51,344 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:51,393 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:51,445 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:51,491 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:51,541 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:51,602 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:51,651 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:51,705 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:51,757 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:51,815 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:51,862 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:51,918 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:51,970 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:52,021 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:52,070 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:52,117 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:52,166 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:52,213 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:52,264 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:52,313 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:52,361 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:52,408 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:52,460 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:52,510 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:52,557 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:52,610 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:52,663 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:52,712 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:52,763 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:52,813 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:52,865 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:52,912 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:52,962 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:53,010 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:53,058 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:53,107 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:53,157 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:53,208 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 13:00:53,259 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 16:47:27,282 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 16:47:27,379 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8000
+2026-12-08 16:47:27,379 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2026-12-08 16:47:27,383 - INFO - werkzeug -  * Restarting with stat
+2026-12-08 16:47:27,852 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 16:47:27,880 - WARNING - werkzeug -  * Debugger is active!
+2026-12-08 16:47:27,884 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-08 17:00:52,152 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\repo_support.py', reloading
+2026-12-08 17:00:52,193 - INFO - werkzeug -  * Restarting with stat
+2026-12-08 17:00:52,656 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 17:00:52,683 - WARNING - werkzeug -  * Debugger is active!
+2026-12-08 17:00:52,686 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-08 17:00:55,732 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\repo_support.py', reloading
+2026-12-08 17:00:55,763 - INFO - werkzeug -  * Restarting with stat
+2026-12-08 17:00:56,171 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 17:00:56,194 - WARNING - werkzeug -  * Debugger is active!
+2026-12-08 17:00:56,196 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-08 17:00:58,241 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\repo_support.py', reloading
+2026-12-08 17:00:58,275 - INFO - werkzeug -  * Restarting with stat
+2026-12-08 17:00:58,749 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 17:00:58,773 - WARNING - werkzeug -  * Debugger is active!
+2026-12-08 17:00:58,775 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-08 17:01:22,020 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\repo_support.py', reloading
+2026-12-08 17:01:22,061 - INFO - werkzeug -  * Restarting with stat
+2026-12-08 17:01:22,523 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 17:01:22,548 - WARNING - werkzeug -  * Debugger is active!
+2026-12-08 17:01:22,550 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-08 17:01:56,886 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\repo_support.py', reloading
+2026-12-08 17:01:56,932 - INFO - werkzeug -  * Restarting with stat
+2026-12-08 17:01:57,355 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 17:01:57,378 - WARNING - werkzeug -  * Debugger is active!
+2026-12-08 17:01:57,381 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-08 17:01:59,421 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\repo_support.py', reloading
+2026-12-08 17:01:59,456 - INFO - werkzeug -  * Restarting with stat
+2026-12-08 17:01:59,845 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 17:01:59,870 - WARNING - werkzeug -  * Debugger is active!
+2026-12-08 17:01:59,873 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-08 17:02:02,928 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\repo_support.py', reloading
+2026-12-08 17:02:02,968 - INFO - werkzeug -  * Restarting with stat
+2026-12-08 17:02:03,375 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 17:02:03,399 - WARNING - werkzeug -  * Debugger is active!
+2026-12-08 17:02:03,401 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-08 17:02:06,461 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\repo_support.py', reloading
+2026-12-08 17:02:06,498 - INFO - werkzeug -  * Restarting with stat
+2026-12-08 17:02:06,909 - INFO - tm6_app - Task Manager API started successfully
+2026-12-08 17:02:06,937 - WARNING - werkzeug -  * Debugger is active!
+2026-12-08 17:02:06,940 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 12:29:56,688 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:29:56,936 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:29:56,967 - ERROR - repositories.user_repository - Error while adding user
+Traceback (most recent call last):
+  File "F:\Python\Code\flask_fastapi_learning\task_manager6\repositories\user_repository.py", line 12, in create_user
+    cursor.execute(
+    ~~~~~~~~~~~~~~^
+        "insert into users (username, email, password_hash) values (?, ?, ?)",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        (username, email, password_hash)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+sqlite3.OperationalError: no such table: users
+2026-12-09 12:29:57,077 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:29:57,080 - ERROR - repositories.user_repository - Error while adding user
+Traceback (most recent call last):
+  File "F:\Python\Code\flask_fastapi_learning\task_manager6\repositories\user_repository.py", line 12, in create_user
+    cursor.execute(
+    ~~~~~~~~~~~~~~^
+        "insert into users (username, email, password_hash) values (?, ?, ?)",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        (username, email, password_hash)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+sqlite3.OperationalError: no such table: users
+2026-12-09 12:29:57,146 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:29:57,203 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:29:57,205 - ERROR - repositories.user_repository - Error while adding user
+Traceback (most recent call last):
+  File "F:\Python\Code\flask_fastapi_learning\task_manager6\repositories\user_repository.py", line 12, in create_user
+    cursor.execute(
+    ~~~~~~~~~~~~~~^
+        "insert into users (username, email, password_hash) values (?, ?, ?)",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        (username, email, password_hash)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+sqlite3.OperationalError: no such table: users
+2026-12-09 12:29:57,260 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:29:57,263 - ERROR - repositories.user_repository - Error while adding user
+Traceback (most recent call last):
+  File "F:\Python\Code\flask_fastapi_learning\task_manager6\repositories\user_repository.py", line 12, in create_user
+    cursor.execute(
+    ~~~~~~~~~~~~~~^
+        "insert into users (username, email, password_hash) values (?, ?, ?)",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        (username, email, password_hash)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+sqlite3.OperationalError: no such table: users
+2026-12-09 12:31:17,104 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:17,314 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:17,383 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:17,451 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:17,509 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:17,575 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:40,154 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:40,532 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:40,599 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:40,650 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:40,706 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:40,765 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:40,822 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:40,824 - INFO - services.task_service - Task creation requested
+2026-12-09 12:31:40,836 - INFO - services.task_service - Task creation successful
+2026-12-09 12:31:40,880 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:40,928 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:40,977 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:41,027 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:41,078 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:41,128 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:41,187 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:41,233 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:41,292 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:41,347 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:41,396 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:41,458 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:41,460 - INFO - services.task_service - Task creation requested
+2026-12-09 12:31:41,474 - INFO - services.task_service - Task creation successful
+2026-12-09 12:31:41,553 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:41,555 - INFO - services.task_service - Task creation requested
+2026-12-09 12:31:41,570 - INFO - services.task_service - Task creation successful
+2026-12-09 12:31:41,639 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:41,642 - INFO - services.task_service - Task creation requested
+2026-12-09 12:31:41,657 - INFO - services.task_service - Task creation successful
+2026-12-09 12:31:41,725 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:41,786 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:41,788 - INFO - services.task_service - Task creation requested
+2026-12-09 12:31:41,813 - INFO - services.task_service - Task creation successful
+2026-12-09 12:31:41,891 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:41,893 - INFO - services.task_service - Task creation requested
+2026-12-09 12:31:41,921 - INFO - services.task_service - Task creation successful
+2026-12-09 12:31:41,968 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:42,022 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:42,024 - INFO - services.task_service - Task creation requested
+2026-12-09 12:31:42,037 - INFO - services.task_service - Task creation successful
+2026-12-09 12:31:42,093 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:42,096 - INFO - services.task_service - Task creation requested
+2026-12-09 12:31:42,120 - INFO - services.task_service - Task creation successful
+2026-12-09 12:31:42,180 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:42,183 - INFO - services.task_service - Task creation requested
+2026-12-09 12:31:42,201 - INFO - services.task_service - Task creation successful
+2026-12-09 12:31:42,271 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:42,329 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:42,396 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:42,413 - ERROR - repositories.task_repository - Error while creating task
+Traceback (most recent call last):
+  File "F:\Python\Code\flask_fastapi_learning\task_manager6\repositories\task_repository.py", line 64, in create_task
+    cursor.execute(
+    ~~~~~~~~~~~~~~^
+        """
+        ^^^
+    ...<4 lines>...
+        (task_id, "None", status)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+sqlite3.IntegrityError: Simulated history insertion failure
+2026-12-09 12:31:42,465 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:42,523 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:42,569 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:42,621 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:42,675 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:42,725 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:42,776 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:42,829 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:42,885 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:42,935 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:42,994 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:43,045 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:43,095 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:43,143 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:43,194 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:43,242 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:43,290 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:43,342 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:43,390 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:43,441 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:43,493 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:43,543 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:43,593 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:43,644 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:43,696 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:43,749 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:43,805 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:43,853 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:43,902 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:43,953 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:44,010 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:44,067 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:44,123 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:44,175 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:44,235 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:44,305 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:44,371 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:44,442 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:44,509 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:44,572 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:44,639 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:44,706 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:44,775 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:44,839 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:44,894 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:44,949 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:45,002 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:45,068 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:45,138 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:45,192 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:31:45,265 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:53:47,579 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:53:47,800 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:53:47,876 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:53:47,943 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:53:47,994 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:53:48,060 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:53:48,129 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:53:48,436 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:53:48,760 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:53:49,226 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:53:49,472 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:54:40,538 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:54:40,743 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:54:40,814 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:54:40,878 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:54:40,929 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:54:40,993 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:54:41,058 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:54:41,324 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:54:41,617 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:54:42,048 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:54:42,284 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:54:57,924 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:54:58,119 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:54:58,187 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:54:58,257 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:54:58,309 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:54:58,390 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:54:58,492 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:54:58,762 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:54:59,080 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:54:59,504 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 12:54:59,757 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:33:00,985 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:33:01,273 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:33:01,390 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:33:01,473 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:33:01,535 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:33:01,606 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:33:01,676 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:33:01,955 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:33:02,214 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:33:02,559 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:33:02,825 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:33:03,316 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:33:03,770 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:34:38,826 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:34:39,049 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:34:39,127 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:34:39,201 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:34:39,263 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:34:39,333 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:34:39,418 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:34:39,694 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:34:39,980 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:34:40,250 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:34:40,511 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:34:40,935 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:34:41,388 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:38:08,065 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:38:08,333 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:38:08,426 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:38:08,497 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:38:08,548 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:38:08,628 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:38:08,691 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:38:08,965 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:38:09,209 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:38:09,492 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:38:09,747 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:38:10,194 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:38:10,612 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:40:58,119 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:40:58,375 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:40:58,464 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:40:58,533 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:40:58,583 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:40:58,653 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:40:58,728 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:40:59,014 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:40:59,263 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:40:59,515 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:40:59,758 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:41:00,188 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:41:00,601 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:41:01,065 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:41:01,339 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:46:09,930 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:46:10,119 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:46:10,198 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:46:10,262 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:46:10,313 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:46:10,374 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:46:10,445 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:46:10,820 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:46:11,104 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:46:11,402 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:46:11,678 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:46:12,140 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:46:12,574 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:46:12,998 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 15:46:13,262 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:20:33,249 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:20:33,345 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8000
+2026-12-09 22:20:33,345 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2026-12-09 22:20:33,348 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:20:33,840 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:20:33,862 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:20:33,864 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:21:03,181 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tm6_app.py', reloading
+2026-12-09 22:21:03,229 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:21:03,672 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:21:28,831 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:21:28,867 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8000
+2026-12-09 22:21:28,867 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2026-12-09 22:21:28,871 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:21:29,295 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:21:29,318 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:21:29,322 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:28:25,683 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\routes\\auth_routes.py', reloading
+2026-12-09 22:28:25,722 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:28:26,224 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:28:26,249 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:28:26,252 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:29:30,962 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\routes\\auth_routes.py', reloading
+2026-12-09 22:29:31,002 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:29:31,497 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:29:31,523 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:29:31,526 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:29:59,819 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\routes\\auth_routes.py', reloading
+2026-12-09 22:29:59,874 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:30:00,359 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:30:00,382 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:30:00,386 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:32:17,879 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tm6_app.py', reloading
+2026-12-09 22:32:17,914 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:32:18,462 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:32:18,494 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:32:18,498 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:32:19,551 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tm6_app.py', reloading
+2026-12-09 22:32:19,607 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:32:20,058 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:32:20,091 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:32:20,095 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:32:43,382 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tm6_app.py', reloading
+2026-12-09 22:32:43,438 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:33:18,307 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:33:18,345 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8000
+2026-12-09 22:33:18,346 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2026-12-09 22:33:18,349 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:33:18,828 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:33:18,855 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:33:18,857 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:35:17,109 - INFO - werkzeug - 127.0.0.1 - - [09/Dec/2026 22:35:17] "[31m[1mPOST /auth/login HTTP/1.1[0m" 401 -
+2026-12-09 22:35:49,481 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\repositories\\user_repository.py', reloading
+2026-12-09 22:35:49,529 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:35:50,005 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:35:50,032 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:35:50,036 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:35:54,109 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\repositories\\user_repository.py', reloading
+2026-12-09 22:35:54,143 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:35:54,623 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:35:54,652 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:35:54,654 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:35:55,726 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\repositories\\user_repository.py', reloading
+2026-12-09 22:35:55,775 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:39:41,244 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:39:41,282 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8000
+2026-12-09 22:39:41,282 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2026-12-09 22:39:41,286 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:39:41,736 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:39:41,764 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:39:41,767 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:39:59,979 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\repo_support.py', reloading
+2026-12-09 22:40:00,023 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:40:00,454 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:40:00,475 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:40:00,477 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:40:12,641 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\repo_support.py', reloading
+2026-12-09 22:40:12,692 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:40:13,151 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:40:13,178 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:40:13,181 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:40:16,236 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\repo_support.py', reloading
+2026-12-09 22:40:16,278 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:40:16,780 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:40:16,806 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:40:16,808 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:40:37,041 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\repo_support.py', reloading
+2026-12-09 22:40:37,084 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:40:37,562 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:40:37,584 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:40:37,586 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:40:41,649 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\repo_support.py', reloading
+2026-12-09 22:40:41,685 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:40:42,135 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:40:42,160 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:40:42,162 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:40:44,208 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\repo_support.py', reloading
+2026-12-09 22:40:44,251 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:40:44,671 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:40:44,693 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:40:44,695 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:40:46,742 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\repo_support.py', reloading
+2026-12-09 22:40:46,776 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:40:47,294 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:40:47,317 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:40:47,319 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:40:56,451 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\repo_support.py', reloading
+2026-12-09 22:40:56,491 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:40:56,996 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:40:57,018 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:40:57,020 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:41:02,097 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\repo_support.py', reloading
+2026-12-09 22:41:02,142 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:41:02,572 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:41:02,594 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:41:02,596 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:41:05,672 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\repo_support.py', reloading
+2026-12-09 22:41:05,704 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:41:06,123 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:41:06,147 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:41:06,150 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:41:10,223 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\repo_support.py', reloading
+2026-12-09 22:41:10,267 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:41:10,716 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:41:10,797 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:41:10,799 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:41:12,848 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\repo_support.py', reloading
+2026-12-09 22:41:12,895 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:41:13,349 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:41:13,374 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:41:13,377 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:41:24,522 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\repo_support.py', reloading
+2026-12-09 22:41:24,564 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:41:24,986 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:41:25,008 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:41:25,010 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:41:26,044 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\repo_support.py', reloading
+2026-12-09 22:41:26,085 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:41:26,508 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:41:26,535 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:41:26,538 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:51:15,484 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\services\\user_service.py', reloading
+2026-12-09 22:51:15,529 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:51:15,979 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:51:16,007 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:51:16,009 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:51:18,056 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\services\\user_service.py', reloading
+2026-12-09 22:51:18,096 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:51:44,199 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:51:44,239 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8000
+2026-12-09 22:51:44,239 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2026-12-09 22:51:44,243 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:52:43,930 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:52:43,963 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8000
+2026-12-09 22:52:43,963 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2026-12-09 22:52:43,966 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:52:44,422 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:52:44,445 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:52:44,448 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:52:48,361 - INFO - werkzeug - 127.0.0.1 - - [09/Dec/2026 22:52:48] "POST /auth/login HTTP/1.1" 200 -
+2026-12-09 22:53:57,225 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:53:57,270 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:53:57,773 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:53:57,796 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:53:57,799 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:53:58,856 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:53:58,893 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:53:59,459 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:53:59,486 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:53:59,489 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:54:00,526 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:54:00,562 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:54:00,998 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:54:01,028 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:54:01,032 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:54:02,073 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:54:02,159 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:54:02,588 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:54:02,615 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:54:02,618 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:54:07,695 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:54:07,746 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:54:08,375 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:54:08,399 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:54:08,401 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:54:09,435 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:54:09,468 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:54:09,963 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:54:09,992 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:54:09,994 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:54:11,037 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:54:11,093 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:54:11,668 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:54:11,692 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:54:11,695 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:54:13,748 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:54:13,784 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:54:14,263 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:54:14,287 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:54:14,289 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:54:16,340 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:54:16,380 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:54:16,863 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:54:16,887 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:54:16,889 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:54:17,926 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:54:17,963 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:54:18,455 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:54:18,482 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:54:18,486 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:54:20,549 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:54:20,609 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:54:21,092 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:54:21,120 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:54:21,124 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:54:50,467 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:54:50,563 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:54:51,059 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:54:51,082 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:54:51,084 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:54:59,214 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:54:59,259 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:54:59,723 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:54:59,751 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:54:59,753 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:55:02,814 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:55:02,860 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:55:03,393 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:55:03,422 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:55:03,424 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:55:04,466 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:55:04,501 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:55:04,967 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:55:04,995 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:55:04,998 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:55:07,054 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:55:07,102 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:55:07,537 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:55:07,562 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:55:07,565 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:55:10,620 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:55:10,657 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:55:11,103 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:55:11,126 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:55:11,129 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:55:15,192 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:55:15,225 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:55:15,660 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:55:15,688 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:55:15,690 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:55:16,731 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:55:16,772 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:55:17,329 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:55:17,363 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:55:17,366 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:55:23,471 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:55:23,523 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:55:23,980 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:55:24,017 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:55:24,021 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:55:26,076 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:55:26,110 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:55:26,562 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:55:26,589 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:55:26,593 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:56:49,469 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:56:49,530 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:56:50,094 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:56:50,118 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:56:50,120 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:56:51,158 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:56:51,192 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:56:51,652 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:56:51,680 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:56:51,684 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:57:02,822 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:57:02,868 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:57:03,331 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:57:03,358 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:57:03,361 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:57:05,411 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:57:05,443 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:57:05,908 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:57:05,935 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:57:05,938 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:57:06,981 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:57:07,014 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:57:07,583 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:57:07,608 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:57:07,610 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:57:51,089 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:57:51,138 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:57:51,589 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:57:51,613 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:57:51,615 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:57:55,688 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:57:55,733 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:57:56,249 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:57:56,272 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:57:56,275 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:57:58,323 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:57:58,357 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:57:58,774 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:57:58,802 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:57:58,804 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:58:29,140 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:58:29,181 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:58:29,731 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:58:29,755 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:58:29,758 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:58:30,800 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:58:30,836 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:58:31,282 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:58:31,309 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:58:31,312 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:58:35,386 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:58:35,435 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:58:35,960 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:58:35,992 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:58:35,996 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:58:37,038 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:58:37,081 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:58:37,575 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:58:37,603 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:58:37,607 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:58:40,674 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:58:40,717 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:58:41,166 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:58:41,190 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:58:41,192 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:58:43,240 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:58:43,273 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:58:43,764 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:58:43,793 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:58:43,795 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:58:44,830 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:58:44,885 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:58:45,350 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:58:45,376 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:58:45,378 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:58:48,434 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:58:48,481 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:58:48,957 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:58:48,985 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:58:48,987 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:59:01,152 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:59:01,190 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:59:01,690 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:59:01,720 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:59:01,723 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:59:04,785 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:59:04,830 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:59:05,358 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:59:05,384 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:59:05,386 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:59:06,425 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:59:06,467 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:59:06,926 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:59:06,949 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:59:06,951 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:59:14,049 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:59:14,100 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:59:14,558 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:59:14,593 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:59:14,596 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:59:16,656 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:59:16,696 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:59:17,129 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:59:17,152 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:59:17,154 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:59:32,354 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:59:32,402 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:59:32,833 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:59:32,856 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:59:32,858 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:59:34,900 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:59:34,941 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:59:35,404 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:59:35,429 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:59:35,432 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:59:50,624 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:59:50,670 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:59:51,114 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:59:51,143 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:59:51,146 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:59:52,181 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:59:52,216 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:59:52,645 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:59:52,672 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:59:52,676 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:59:55,736 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:59:55,770 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:59:56,257 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:59:56,288 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:59:56,291 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 22:59:58,350 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 22:59:58,391 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 22:59:58,844 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 22:59:58,868 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 22:59:58,870 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:00:00,920 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:00:00,955 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:00:01,417 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:00:01,443 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:00:01,447 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:00:06,535 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:00:06,576 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:00:07,070 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:00:07,098 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:00:07,101 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:00:09,158 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:00:09,193 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:00:09,642 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:00:09,668 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:00:09,671 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:00:10,707 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:00:10,748 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:00:11,175 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:00:11,201 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:00:11,204 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:00:12,239 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:00:12,274 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:00:12,769 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:00:12,791 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:00:12,794 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:00:21,924 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:00:21,981 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:00:22,487 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:00:22,511 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:00:22,514 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:00:27,617 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:00:27,655 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:00:28,126 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:00:28,150 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:00:28,152 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:00:37,266 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:00:37,310 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:00:37,760 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:00:37,789 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:00:37,793 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:00:43,878 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:00:43,923 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:00:44,373 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:00:44,401 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:00:44,404 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:00:45,445 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:00:45,479 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:00:45,938 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:00:45,968 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:00:45,972 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:00:49,045 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:00:49,079 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:00:49,523 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:00:49,552 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:00:49,554 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:01:03,721 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:01:03,769 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:01:04,231 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:01:04,256 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:01:04,259 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:01:07,322 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:01:07,355 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:01:07,796 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:01:07,824 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:01:07,828 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:01:16,950 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:01:16,993 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:01:17,465 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:01:17,491 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:01:17,493 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:01:37,735 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:01:37,783 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:01:38,282 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:01:38,305 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:01:38,307 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:01:42,380 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:01:42,414 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:01:42,994 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:01:43,036 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:01:43,040 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:01:45,098 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:01:45,132 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:01:45,601 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:01:45,633 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:01:45,637 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:01:47,693 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:01:47,735 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:01:48,199 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:01:48,228 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:01:48,231 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:01:49,285 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:01:49,322 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:01:49,768 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:01:49,798 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:01:49,801 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:01:52,873 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:01:52,914 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:01:53,384 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:01:53,407 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:01:53,409 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:01:54,451 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:01:54,484 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:01:54,968 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:01:54,994 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:01:54,997 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:01:56,039 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:01:56,072 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:01:56,573 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:01:56,600 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:01:56,603 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:01:59,661 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:01:59,693 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:02:00,145 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:02:00,169 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:02:00,171 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:02:01,206 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:02:01,250 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:02:01,717 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:02:01,744 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:02:01,747 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:02:04,804 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:02:04,839 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:02:05,286 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:02:05,315 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:02:05,318 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:02:16,469 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:02:16,512 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:02:16,988 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:02:17,016 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:02:17,018 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:02:19,073 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:02:19,110 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:02:19,632 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:02:19,660 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:02:19,662 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:02:20,703 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:02:20,750 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:02:21,179 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:02:21,201 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:02:21,204 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:02:27,281 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:02:27,324 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:02:27,790 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:02:27,816 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:02:27,820 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:02:35,931 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:02:35,966 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:02:36,407 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:02:36,434 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:02:36,436 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:02:43,564 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:02:43,602 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:02:44,124 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:02:44,147 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:02:44,149 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:02:45,183 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:02:45,217 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:02:45,644 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:02:45,667 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:02:45,670 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:02:51,748 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:02:51,790 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:02:52,264 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:02:52,287 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:02:52,289 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:03:13,532 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:03:13,578 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:03:14,125 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:03:14,154 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:03:14,158 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:03:15,198 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:03:15,232 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:03:15,745 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:03:15,772 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:03:15,775 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:03:16,816 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:03:16,877 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:03:17,331 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:03:17,362 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:03:17,365 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:03:18,407 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:03:18,442 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:03:18,909 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:03:18,999 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:03:19,004 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:03:23,111 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:03:23,167 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:03:23,671 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:03:23,703 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:03:23,708 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:03:25,773 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:03:25,816 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:03:26,263 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:03:26,290 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:03:26,292 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:03:28,338 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:03:28,379 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:03:28,829 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:03:28,856 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:03:28,859 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:03:30,898 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:03:30,934 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:03:31,374 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:03:31,398 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:03:31,401 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:03:32,436 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:03:32,468 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:03:32,911 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:03:32,938 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:03:32,942 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:03:36,001 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:03:36,046 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:03:36,559 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:03:36,589 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:03:36,592 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:03:37,635 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:03:37,667 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:03:38,119 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:03:38,146 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:03:38,148 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:03:58,383 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:03:58,432 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:03:59,014 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:03:59,037 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:03:59,040 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:04:03,113 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:04:03,150 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:04:03,683 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:04:03,713 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:04:03,715 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:04:10,821 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:04:10,878 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:04:11,337 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:04:11,366 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:04:11,368 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:04:12,405 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:04:12,436 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:04:12,859 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:04:12,886 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:04:12,889 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:04:16,954 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:04:17,006 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:04:17,440 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:04:17,467 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:04:17,471 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:04:31,650 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:04:31,684 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:04:32,133 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:04:32,157 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:04:32,159 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:04:35,212 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:04:35,257 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:04:35,742 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:04:35,767 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:04:35,769 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:04:58,068 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:04:58,122 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:04:58,612 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:04:58,640 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:04:58,643 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:04:59,677 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:04:59,712 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:05:00,139 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:05:00,166 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:05:00,169 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:05:02,213 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:05:02,258 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:05:02,706 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:05:02,736 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:05:02,739 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:05:05,804 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:05:05,846 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:05:06,332 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:05:06,365 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:05:06,368 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:05:08,423 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:05:08,467 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:05:08,962 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:05:08,990 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:05:08,993 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:05:10,041 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:05:10,073 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:05:10,512 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:05:10,538 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:05:10,540 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:05:13,600 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:05:13,643 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:05:14,207 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:05:14,235 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:05:14,237 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:05:15,272 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:05:15,309 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:05:15,780 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:05:15,807 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:05:15,809 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:05:18,866 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:05:18,901 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:05:19,406 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:05:19,439 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:05:19,443 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:05:22,527 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:05:22,567 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:05:23,021 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:05:23,058 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:05:23,063 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:05:25,121 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager6\\tests\\test_users.py', reloading
+2026-12-09 23:05:25,175 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:05:25,635 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:05:25,662 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:05:25,666 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:05:40,916 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:06:35,936 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:06:36,121 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:06:36,187 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:06:36,253 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:06:36,304 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:06:36,373 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:06:36,444 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:06:36,690 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:06:36,943 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:06:37,169 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:06:37,406 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:06:37,855 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:06:38,284 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:06:38,722 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:06:38,961 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:06:39,424 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:06:39,586 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:06:39,701 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:06:39,808 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:06:39,913 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:06:40,015 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:08:39,235 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:08:39,424 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:08:39,491 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:08:39,557 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:08:39,604 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:08:39,686 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:08:39,754 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:08:40,059 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:08:40,349 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:08:40,632 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:08:40,887 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:08:41,320 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:08:41,762 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:08:42,176 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:08:42,414 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:08:42,857 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:08:43,015 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:08:43,091 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:08:43,168 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:08:43,238 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:08:43,317 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:10:31,892 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:10:31,933 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8000
+2026-12-09 23:10:31,933 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2026-12-09 23:10:31,936 - INFO - werkzeug -  * Restarting with stat
+2026-12-09 23:10:32,376 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:10:32,401 - WARNING - werkzeug -  * Debugger is active!
+2026-12-09 23:10:32,403 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-09 23:10:44,963 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:10:45,144 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:10:45,217 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:10:45,277 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:10:45,326 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:10:45,387 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:10:45,464 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:10:45,818 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:10:46,093 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:10:46,365 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:10:46,611 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:10:47,030 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:10:47,484 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:10:47,897 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:10:48,149 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:10:48,566 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:10:48,692 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:10:48,764 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:10:48,849 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:10:48,921 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:10:48,998 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:12:06,034 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:12:06,215 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:12:06,283 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:12:06,354 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:12:06,408 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:12:06,474 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:12:06,552 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:12:06,809 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:12:07,053 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:12:07,304 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:12:07,541 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:12:07,949 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:12:08,356 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:12:08,779 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:12:09,045 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:12:09,455 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:12:09,576 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:12:09,646 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:12:09,710 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:12:09,776 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:12:09,837 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:17:13,351 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:17:13,557 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:17:13,621 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:17:13,690 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:17:13,735 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:17:13,803 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:17:13,871 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:17:14,123 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:17:14,391 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:17:14,674 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:17:14,917 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:17:15,377 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:17:15,830 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:17:16,257 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:17:16,491 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:17:16,920 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:17:17,049 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:17:17,118 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:17:17,183 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:17:17,250 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:17:17,317 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:24:07,742 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:24:07,949 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:24:08,026 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:24:08,099 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:24:08,150 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:24:08,218 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:24:08,303 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:24:08,560 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:24:08,793 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:24:09,030 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:24:09,278 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:24:09,714 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:24:10,131 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:24:10,542 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:24:10,778 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:24:11,206 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:24:11,328 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:24:11,447 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:24:11,516 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:24:11,579 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:24:11,639 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:26:58,799 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:26:59,013 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:26:59,092 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:26:59,163 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:26:59,213 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:26:59,279 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:26:59,342 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:26:59,601 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:26:59,852 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:27:00,107 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:27:00,358 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:27:00,809 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:27:01,217 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:27:01,640 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:27:01,872 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:27:02,294 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:27:02,432 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:27:02,494 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:27:02,561 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:27:02,621 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:27:02,681 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:27:44,961 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:27:45,146 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:27:45,213 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:27:45,271 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:27:45,316 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:27:45,375 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:27:45,449 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:27:45,699 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:27:45,937 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:27:46,228 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:27:46,506 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:27:46,925 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:27:47,398 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:27:47,810 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:27:48,048 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:27:48,455 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:27:48,578 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:27:48,649 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:27:48,708 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:27:48,772 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:27:48,839 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:33:27,244 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:33:27,431 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:33:27,503 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:33:27,565 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:33:27,614 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:33:27,677 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:33:27,744 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:33:28,022 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:33:28,321 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:33:28,569 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:33:28,802 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:33:29,220 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:33:29,631 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:33:30,056 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:33:30,295 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:33:30,708 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:33:30,844 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:33:30,908 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:33:30,978 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:33:31,040 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:33:31,114 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:33:31,188 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:37:15,955 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:37:16,149 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:37:16,228 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:37:16,298 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:37:16,347 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:37:16,418 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:37:16,487 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:37:16,752 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:37:17,049 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:37:17,300 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:37:17,542 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:37:17,981 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:37:18,398 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:37:18,858 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:37:19,103 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:37:19,514 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:37:19,970 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:37:20,426 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:37:20,675 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:37:20,906 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:37:21,154 - INFO - tm6_app - Task Manager API started successfully
+2026-12-09 23:37:21,561 - INFO - tm6_app - Task Manager API started successfully
+2026-12-10 00:03:14,624 - INFO - tm6_app - Task Manager API started successfully
+2026-12-10 00:03:14,845 - INFO - tm6_app - Task Manager API started successfully
+2026-12-10 00:03:14,941 - INFO - tm6_app - Task Manager API started successfully

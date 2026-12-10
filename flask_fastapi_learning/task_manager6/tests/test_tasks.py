@@ -155,16 +155,16 @@ def test_update_task_status_creates_history(client):
     )
     print(response.json)
     assert response.status_code==201
-    id = response.json["task"]["id"]
-    print(f"id -------------{id}")
-    old_history = get_task_history_repo(id)
+    task_id = response.json["task"]["id"]
+    print(f"id -------------{task_id}")
+    old_history = get_task_history_repo(task_id)
     print(f"old history -->{old_history}")
     response = client.patch(
-        f"/tasks/{id}",
+        f"/tasks/{task_id}",
         json={"status": "in_progress"}
     )
     print(response.json)
-    new_history = get_task_history_repo(id)
+    new_history = get_task_history_repo(task_id)
     print(f"new history -->{new_history}")
     assert response.status_code == 200
     assert response.json["message"] == "Task updated successfully"
@@ -192,20 +192,20 @@ def test_completed_task_cannot_be_changed_to_pending(client):
     print(response.json)
     assert response.status_code==201
     
-    id = response.json["task"]["id"]
-    print(f"id -------------{id}")
+    task_id = response.json["task"]["id"]
+    print(f"id -------------{task_id}")
     
-    old_history = get_task_history_repo(id)
+    old_history = get_task_history_repo(task_id)
     print(f"old history -->{old_history}")
     
     response = client.patch(
-        f"/tasks/{id}",
+        f"/tasks/{task_id}",
         json={"status": "completed"}
     )
 
     assert response.status_code==200
     
-    completed_history = get_task_history_repo(id)
+    completed_history = get_task_history_repo(task_id)
     assert len(completed_history["history"]) == len(old_history["history"]) + 1
     latest_history = completed_history["history"][-1]
 
@@ -213,11 +213,11 @@ def test_completed_task_cannot_be_changed_to_pending(client):
     assert latest_history["new_status"] == "completed"
 
     response = client.patch(
-        f"/tasks/{id}",
+        f"/tasks/{task_id}",
         json={"status": "pending"}
     )
     print("latest response ----->",response.json)
-    new_history = get_task_history_repo(id)
+    new_history = get_task_history_repo(task_id)
 
     assert response.status_code == 400
     assert response.json["error"] == "Completed task cannot move back backwards"
@@ -235,17 +235,17 @@ def test_in_progress_task_cannot_be_changed_to_pending(client):
     )
     assert response.status_code==201
     
-    id = response.json["task"]["id"]
-    old_history = get_task_history_repo(id)
+    task_id = response.json["task"]["id"]
+    old_history = get_task_history_repo(task_id)
     
     response = client.patch(
-        f"/tasks/{id}",
+        f"/tasks/{task_id}",
         json={"status": "in_progress"}
     )
 
     assert response.status_code==200
     
-    in_progress_history = get_task_history_repo(id)
+    in_progress_history = get_task_history_repo(task_id)
     assert len(in_progress_history["history"]) == len(old_history["history"]) + 1
     
     latest_history = in_progress_history["history"][-1]
@@ -254,11 +254,11 @@ def test_in_progress_task_cannot_be_changed_to_pending(client):
     assert latest_history["new_status"] == "in_progress"
 
     response = client.patch(
-        f"/tasks/{id}",
+        f"/tasks/{task_id}",
         json={"status": "pending"}
     )
     
-    new_history = get_task_history_repo(id)
+    new_history = get_task_history_repo(task_id)
 
     assert response.status_code == 400
     assert response.json["error"] == "In_progress task cannot move back to pending"
@@ -282,14 +282,14 @@ def test_put_update_task(client):
     )
     assert response.status_code==201
     
-    id = response.json["task"]["id"]
+    task_id = response.json["task"]["id"]
 
     response = client.put(
-        f"/tasks/{id}",
+        f"/tasks/{task_id}",
         json={"status": "in_progress", "title":"A brand new task updated"}
     )
     assert response.status_code==200
-    new_history = get_task_history_repo(id)
+    new_history = get_task_history_repo(task_id)
     latest_history = new_history["history"][-1]
     assert response.json["task"]["title"]=="A brand new task updated"
     assert response.json["task"]["status"]=="in_progress"
@@ -303,10 +303,10 @@ def test_put_without_status(client):
     )
     assert response.status_code==201
     
-    id = response.json["task"]["id"]
+    task_id = response.json["task"]["id"]
 
     response = client.put(
-        f"/tasks/{id}",
+        f"/tasks/{task_id}",
         json={"title":"A brand new task updated again"}
     )
     assert response.status_code==400
@@ -329,10 +329,10 @@ def test_put_with_unsupported_field(client):
     )
     assert response.status_code==201
     
-    id = response.json["task"]["id"]
+    task_id = response.json["task"]["id"]
 
     response = client.put(
-        f"/tasks/{id}",
+        f"/tasks/{task_id}",
         json={"title":"A brand new task updated again", "progress":"zero"}
     )
     assert response.status_code==400
@@ -345,10 +345,10 @@ def test_put_with_invalid_json(client):
     )
     assert response.status_code==201
     
-    id = response.json["task"]["id"]
+    task_id = response.json["task"]["id"]
 
     response = client.put(
-        f"/tasks/{id}",
+        f"/tasks/{task_id}",
         data = "This is not json",
         content_type = "application/json"
     )
