@@ -4754,3 +4754,350 @@ sqlite3.IntegrityError: Simulated history insertion failure
 2026-12-10 00:03:14,624 - INFO - tm6_app - Task Manager API started successfully
 2026-12-10 00:03:14,845 - INFO - tm6_app - Task Manager API started successfully
 2026-12-10 00:03:14,941 - INFO - tm6_app - Task Manager API started successfully
+2026-12-10 10:46:28,521 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 10:46:28,603 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8000
+2026-12-10 10:46:28,603 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2026-12-10 10:46:28,607 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 10:48:20,192 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 10:48:20,229 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8000
+2026-12-10 10:48:20,229 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2026-12-10 10:48:20,231 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 10:48:20,656 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 10:48:20,680 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 10:48:20,682 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 10:49:15,268 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\repo_support.py', reloading
+2026-12-10 10:49:15,301 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 10:49:15,708 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 10:49:15,730 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 10:49:15,732 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 10:49:18,795 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\repo_support.py', reloading
+2026-12-10 10:49:18,833 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 10:49:19,263 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 10:49:19,288 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 10:49:19,290 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 10:50:29,940 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 10:50:29,971 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8000
+2026-12-10 10:50:29,971 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2026-12-10 10:50:29,973 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 10:50:30,359 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 10:50:30,380 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 10:50:30,382 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 10:52:01,297 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\repositories\\task_repository.py', reloading
+2026-12-10 10:52:01,332 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 10:52:01,786 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 10:52:01,807 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 10:52:01,810 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 10:52:03,856 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\repositories\\task_repository.py', reloading
+2026-12-10 10:52:03,891 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 10:52:04,297 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 10:52:04,319 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 10:52:04,321 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 10:52:08,391 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\repositories\\task_repository.py', reloading
+2026-12-10 10:52:08,426 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 10:52:08,846 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 10:52:08,872 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 10:52:08,875 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 10:52:10,955 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\repositories\\task_repository.py', reloading
+2026-12-10 10:52:11,000 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 10:52:11,497 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 10:52:11,569 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 10:52:11,573 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 10:52:12,627 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\repositories\\task_repository.py', reloading
+2026-12-10 10:52:12,662 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 10:52:13,075 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 10:52:13,098 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 10:52:13,100 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 10:52:16,158 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\repositories\\task_repository.py', reloading
+2026-12-10 10:52:16,194 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 10:52:16,629 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 10:52:16,652 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 10:52:16,654 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 10:52:19,759 - INFO - werkzeug - 127.0.0.1 - - [10/Dec/2026 10:52:19] "[31m[1mPOST /tasks HTTP/1.1[0m" 401 -
+2026-12-10 10:53:39,480 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\repositories\\task_repository.py', reloading
+2026-12-10 10:53:39,516 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 10:53:39,927 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 10:53:39,949 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 10:53:39,951 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 10:53:40,986 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\repositories\\task_repository.py', reloading
+2026-12-10 10:53:41,020 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 10:53:41,422 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 10:53:41,446 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 10:53:41,449 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 11:55:16,376 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\routes\\task_routes.py', reloading
+2026-12-10 11:55:16,415 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 11:55:17,438 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 11:55:17,492 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 11:55:17,496 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 11:55:24,614 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\routes\\task_routes.py', reloading
+2026-12-10 11:55:24,651 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 11:55:25,065 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 11:55:25,089 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 11:55:25,091 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 11:56:24,696 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\routes\\task_routes.py', reloading
+2026-12-10 11:56:24,730 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 12:02:27,189 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 12:02:27,264 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8000
+2026-12-10 12:02:27,264 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2026-12-10 12:02:27,267 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 12:02:27,737 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 12:02:27,762 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 12:02:27,765 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 12:03:33,741 - INFO - werkzeug - 127.0.0.1 - - [10/Dec/2026 12:03:33] "POST /auth/login HTTP/1.1" 200 -
+2026-12-10 12:03:58,331 - INFO - services.task_service - Task creation requested
+2026-12-10 12:03:58,332 - ERROR - repositories.task_repository - Error while creating task
+Traceback (most recent call last):
+  File "F:\Python\Code\flask_fastapi_learning\task_manager7\repositories\task_repository.py", line 58, in create_task
+    cursor.execute(
+    ~~~~~~~~~~~~~~^
+        "insert into tasks (title, status, user_id) values(?,?,?)",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        (title, status, user_id)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+sqlite3.OperationalError: no such table: tasks
+2026-12-10 12:03:58,334 - INFO - werkzeug - 127.0.0.1 - - [10/Dec/2026 12:03:58] "[35m[1mPOST /tasks HTTP/1.1[0m" 500 -
+2026-12-10 12:05:11,811 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 12:05:11,843 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8000
+2026-12-10 12:05:11,843 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2026-12-10 12:05:11,845 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 12:05:12,261 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 12:05:12,281 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 12:05:12,283 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 12:05:18,075 - INFO - werkzeug - 127.0.0.1 - - [10/Dec/2026 12:05:18] "POST /auth/login HTTP/1.1" 200 -
+2026-12-10 12:05:33,237 - INFO - services.task_service - Task creation requested
+2026-12-10 12:05:33,247 - INFO - services.task_service - Task creation successful
+2026-12-10 12:05:33,248 - INFO - werkzeug - 127.0.0.1 - - [10/Dec/2026 12:05:33] "[35m[1mPOST /tasks HTTP/1.1[0m" 201 -
+2026-12-10 12:08:32,306 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\repositories\\task_repository.py', reloading
+2026-12-10 12:08:32,376 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 12:08:32,883 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 12:08:32,908 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 12:08:32,912 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 12:08:33,953 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\repositories\\task_repository.py', reloading
+2026-12-10 12:08:33,988 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 12:08:34,392 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 12:08:34,417 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 12:08:34,419 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 12:08:35,460 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\repositories\\task_repository.py', reloading
+2026-12-10 12:08:35,492 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 12:08:35,909 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 12:08:35,931 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 12:08:35,933 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 12:09:01,207 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\repositories\\task_repository.py', reloading
+2026-12-10 12:09:01,244 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 12:09:01,720 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 12:09:01,747 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 12:09:01,750 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 12:09:02,796 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\repositories\\task_repository.py', reloading
+2026-12-10 12:09:02,830 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 12:09:03,266 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 12:09:03,293 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 12:09:03,296 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 12:09:08,368 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\repositories\\task_repository.py', reloading
+2026-12-10 12:09:08,403 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 12:09:08,832 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 12:09:08,854 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 12:09:08,856 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 12:09:38,206 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\repositories\\task_repository.py', reloading
+2026-12-10 12:09:38,256 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 12:09:38,683 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 12:09:38,706 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 12:09:38,709 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 12:09:39,749 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\repositories\\task_repository.py', reloading
+2026-12-10 12:09:39,791 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 12:09:40,231 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 12:09:40,257 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 12:09:40,260 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 12:10:33,808 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\repositories\\task_repository.py', reloading
+2026-12-10 12:10:33,841 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 12:10:34,267 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 12:10:34,289 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 12:10:34,292 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 12:11:06,659 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\services\\task_service.py', reloading
+2026-12-10 12:11:06,710 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 13:02:31,767 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 13:02:31,856 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8000
+2026-12-10 13:02:31,856 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2026-12-10 13:02:31,858 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 13:02:32,302 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 13:02:32,324 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 13:02:32,327 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 13:02:36,150 - INFO - werkzeug - 127.0.0.1 - - [10/Dec/2026 13:02:36] "POST /auth/login HTTP/1.1" 200 -
+2026-12-10 13:02:56,676 - INFO - werkzeug - 127.0.0.1 - - [10/Dec/2026 13:02:56] "GET /tasks/1 HTTP/1.1" 200 -
+2026-12-10 13:03:12,933 - INFO - werkzeug - 127.0.0.1 - - [10/Dec/2026 13:03:12] "GET /tasks HTTP/1.1" 200 -
+2026-12-10 13:03:20,973 - INFO - werkzeug - 127.0.0.1 - - [10/Dec/2026 13:03:20] "[33mGET /tasks/12 HTTP/1.1[0m" 404 -
+2026-12-10 13:03:23,695 - INFO - werkzeug - 127.0.0.1 - - [10/Dec/2026 13:03:23] "[33mGET /tasks/2 HTTP/1.1[0m" 404 -
+2026-12-10 13:09:06,307 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\repositories\\task_repository.py', reloading
+2026-12-10 13:09:06,344 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 13:21:45,853 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 13:21:45,929 - INFO - werkzeug - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8000
+2026-12-10 13:21:45,929 - INFO - werkzeug - [33mPress CTRL+C to quit[0m
+2026-12-10 13:21:45,932 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 13:21:46,419 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 13:21:46,448 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 13:21:46,451 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 13:21:52,419 - INFO - werkzeug - 127.0.0.1 - - [10/Dec/2026 13:21:52] "GET /tasks HTTP/1.1" 200 -
+2026-12-10 13:21:58,989 - INFO - werkzeug - 127.0.0.1 - - [10/Dec/2026 13:21:58] "[33mGET /tasks/2 HTTP/1.1[0m" 404 -
+2026-12-10 13:22:01,480 - INFO - werkzeug - 127.0.0.1 - - [10/Dec/2026 13:22:01] "[33mGET /tasks/21 HTTP/1.1[0m" 404 -
+2026-12-10 13:22:03,507 - INFO - werkzeug - 127.0.0.1 - - [10/Dec/2026 13:22:03] "GET /tasks/1 HTTP/1.1" 200 -
+2026-12-10 13:22:10,419 - INFO - werkzeug - 127.0.0.1 - - [10/Dec/2026 13:22:10] "[31m[1mGET /tasks/5/history HTTP/1.1[0m" 401 -
+2026-12-10 13:22:39,272 - ERROR - tm7_app - Unexpected application error
+Traceback (most recent call last):
+  File "F:\Python\Code\flask_fastapi_learning\venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "F:\Python\Code\flask_fastapi_learning\venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "F:\Python\Code\flask_fastapi_learning\venv\Lib\site-packages\flask_jwt_extended\view_decorators.py", line 170, in decorator
+    return current_app.ensure_sync(fn)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "F:\Python\Code\flask_fastapi_learning\task_manager7\routes\task_routes.py", line 171, in get_task_history
+    result = get_task_history_service(task_id)
+TypeError: get_task_history_service() missing 1 required positional argument: 'user_id'
+2026-12-10 13:22:39,275 - INFO - werkzeug - 127.0.0.1 - - [10/Dec/2026 13:22:39] "[35m[1mGET /tasks/5/history HTTP/1.1[0m" 500 -
+2026-12-10 13:23:29,551 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\routes\\task_routes.py', reloading
+2026-12-10 13:23:29,585 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 13:23:30,013 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 13:23:30,035 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 13:23:30,038 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 13:23:52,286 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\services\\task_service.py', reloading
+2026-12-10 13:23:52,329 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 13:23:52,861 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 13:23:52,888 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 13:23:52,892 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 13:23:53,932 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\services\\task_service.py', reloading
+2026-12-10 13:23:53,968 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 13:23:54,465 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 13:23:54,498 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 13:23:54,501 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 13:23:56,554 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\services\\task_service.py', reloading
+2026-12-10 13:23:56,608 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 13:23:57,023 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 13:23:57,046 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 13:23:57,049 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 13:24:05,159 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\services\\task_service.py', reloading
+2026-12-10 13:24:05,197 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 13:24:05,691 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 13:24:05,719 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 13:24:05,722 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 13:24:24,940 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\routes\\task_routes.py', reloading
+2026-12-10 13:24:24,985 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 13:24:25,558 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 13:24:25,585 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 13:24:25,588 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 13:24:26,635 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\routes\\task_routes.py', reloading
+2026-12-10 13:24:26,697 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 13:24:27,152 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 13:24:27,176 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 13:24:27,178 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 13:24:37,311 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\routes\\task_routes.py', reloading
+2026-12-10 13:24:37,344 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 13:24:37,871 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 13:24:37,898 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 13:24:37,901 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 13:24:38,942 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\routes\\task_routes.py', reloading
+2026-12-10 13:24:38,986 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 13:24:39,419 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 13:24:39,442 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 13:24:39,445 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 13:24:43,516 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\routes\\task_routes.py', reloading
+2026-12-10 13:24:43,564 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 13:24:44,048 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 13:24:44,075 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 13:24:44,077 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 13:24:46,135 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\routes\\task_routes.py', reloading
+2026-12-10 13:24:46,177 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 13:24:46,681 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 13:24:46,705 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 13:24:46,708 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 13:24:56,849 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\routes\\task_routes.py', reloading
+2026-12-10 13:24:56,890 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 13:24:57,390 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 13:24:57,416 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 13:24:57,419 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 13:24:58,456 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\routes\\task_routes.py', reloading
+2026-12-10 13:24:58,521 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 13:24:58,932 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 13:24:58,957 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 13:24:58,959 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 13:25:07,070 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\routes\\task_routes.py', reloading
+2026-12-10 13:25:07,118 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 13:25:07,613 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 13:25:07,639 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 13:25:07,642 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 13:25:09,711 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\routes\\task_routes.py', reloading
+2026-12-10 13:25:09,772 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 13:25:10,272 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 13:25:10,299 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 13:25:10,303 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 13:25:26,498 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\routes\\task_routes.py', reloading
+2026-12-10 13:25:26,540 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 13:25:27,041 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 13:25:27,067 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 13:25:27,070 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 13:25:28,109 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\routes\\task_routes.py', reloading
+2026-12-10 13:25:28,144 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 13:25:28,565 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 13:25:28,587 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 13:25:28,590 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 13:25:34,684 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\routes\\task_routes.py', reloading
+2026-12-10 13:25:34,720 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 13:25:35,170 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 13:25:35,203 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 13:25:35,207 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 13:25:36,259 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\routes\\task_routes.py', reloading
+2026-12-10 13:25:36,325 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 13:25:36,777 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 13:25:36,801 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 13:25:36,804 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 13:25:49,963 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\routes\\task_routes.py', reloading
+2026-12-10 13:25:50,000 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 13:25:50,437 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 13:25:50,459 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 13:25:50,461 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 13:25:55,276 - INFO - werkzeug - 127.0.0.1 - - [10/Dec/2026 13:25:55] "[33mGET /tasks/5/history HTTP/1.1[0m" 404 -
+2026-12-10 13:26:01,498 - INFO - werkzeug - 127.0.0.1 - - [10/Dec/2026 13:26:01] "GET /tasks/1/history HTTP/1.1" 200 -
+2026-12-10 13:26:07,373 - INFO - werkzeug - 127.0.0.1 - - [10/Dec/2026 13:26:07] "GET /tasks/3/history HTTP/1.1" 200 -
+2026-12-10 13:26:11,673 - INFO - werkzeug - 127.0.0.1 - - [10/Dec/2026 13:26:11] "[33mGET /tasks/2/history HTTP/1.1[0m" 404 -
+2026-12-10 13:26:35,142 - INFO - werkzeug - 127.0.0.1 - - [10/Dec/2026 13:26:35] "[31m[1mPOST /tasks HTTP/1.1[0m" 401 -
+2026-12-10 13:26:44,520 - INFO - werkzeug - 127.0.0.1 - - [10/Dec/2026 13:26:44] "POST /auth/login HTTP/1.1" 200 -
+2026-12-10 13:27:01,599 - INFO - services.task_service - Task creation requested
+2026-12-10 13:27:01,610 - INFO - services.task_service - Task creation successful
+2026-12-10 13:27:01,611 - INFO - werkzeug - 127.0.0.1 - - [10/Dec/2026 13:27:01] "[35m[1mPOST /tasks HTTP/1.1[0m" 201 -
+2026-12-10 13:27:20,855 - INFO - werkzeug - 127.0.0.1 - - [10/Dec/2026 13:27:20] "[31m[1mPUT /tasks/1 HTTP/1.1[0m" 400 -
+2026-12-10 13:27:51,652 - INFO - werkzeug - 127.0.0.1 - - [10/Dec/2026 13:27:51] "PUT /tasks/1 HTTP/1.1" 200 -
+2026-12-10 13:27:54,835 - INFO - werkzeug - 127.0.0.1 - - [10/Dec/2026 13:27:54] "PUT /tasks/1 HTTP/1.1" 200 -
+2026-12-10 13:28:03,661 - INFO - werkzeug - 127.0.0.1 - - [10/Dec/2026 13:28:03] "GET /tasks/1/history HTTP/1.1" 200 -
+2026-12-10 13:28:43,816 - INFO - werkzeug - 127.0.0.1 - - [10/Dec/2026 13:28:43] "[33mPATCH /tasks/5 HTTP/1.1[0m" 404 -
+2026-12-10 13:28:49,395 - INFO - werkzeug - 127.0.0.1 - - [10/Dec/2026 13:28:49] "PATCH /tasks/1 HTTP/1.1" 200 -
+2026-12-10 13:29:01,189 - INFO - werkzeug - 127.0.0.1 - - [10/Dec/2026 13:29:01] "[31m[1mDELETE /tasks/9 HTTP/1.1[0m" 401 -
+2026-12-10 13:29:11,943 - INFO - werkzeug - 127.0.0.1 - - [10/Dec/2026 13:29:11] "[33mDELETE /tasks/9 HTTP/1.1[0m" 404 -
+2026-12-10 13:29:17,443 - INFO - werkzeug - 127.0.0.1 - - [10/Dec/2026 13:29:17] "DELETE /tasks/2 HTTP/1.1" 200 -
+2026-12-10 13:29:48,940 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\routes\\task_routes.py', reloading
+2026-12-10 13:29:48,975 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 13:29:49,509 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 13:29:49,538 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 13:29:49,541 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 13:30:08,827 - INFO - werkzeug -  * Detected change in 'F:\\Python\\Code\\flask_fastapi_learning\\task_manager7\\routes\\task_routes.py', reloading
+2026-12-10 13:30:08,862 - INFO - werkzeug -  * Restarting with stat
+2026-12-10 13:30:09,261 - INFO - tm7_app - Task Manager API started successfully
+2026-12-10 13:30:09,283 - WARNING - werkzeug -  * Debugger is active!
+2026-12-10 13:30:09,285 - INFO - werkzeug -  * Debugger PIN: 855-507-881
+2026-12-10 13:30:25,569 - INFO - werkzeug - 127.0.0.1 - - [10/Dec/2026 13:30:25] "GET /tasks HTTP/1.1" 200 -
+2026-12-10 13:37:43,739 - INFO - werkzeug - 127.0.0.1 - - [10/Dec/2026 13:37:43] "POST /auth/login HTTP/1.1" 200 -
+2026-12-10 13:38:11,195 - INFO - services.task_service - Task creation requested
+2026-12-10 13:38:11,206 - INFO - services.task_service - Task creation successful
+2026-12-10 13:38:11,206 - INFO - werkzeug - 127.0.0.1 - - [10/Dec/2026 13:38:11] "[35m[1mPOST /tasks HTTP/1.1[0m" 201 -
+2026-12-10 13:38:25,097 - INFO - werkzeug - 127.0.0.1 - - [10/Dec/2026 13:38:25] "[33mDELETE /tasks/2 HTTP/1.1[0m" 404 -
+2026-12-10 13:38:33,766 - INFO - werkzeug - 127.0.0.1 - - [10/Dec/2026 13:38:33] "[33mDELETE /tasks/5 HTTP/1.1[0m" 404 -
+2026-12-10 13:38:39,148 - INFO - werkzeug - 127.0.0.1 - - [10/Dec/2026 13:38:39] "[33mDELETE /tasks/5 HTTP/1.1[0m" 404 -
+2026-12-10 13:38:44,328 - INFO - werkzeug - 127.0.0.1 - - [10/Dec/2026 13:38:44] "DELETE /tasks/4 HTTP/1.1" 200 -
+2026-12-10 13:38:50,210 - INFO - werkzeug - 127.0.0.1 - - [10/Dec/2026 13:38:50] "[33mDELETE /tasks/5 HTTP/1.1[0m" 404 -
+2026-12-10 13:39:17,126 - INFO - werkzeug - 127.0.0.1 - - [10/Dec/2026 13:39:17] "GET /tasks HTTP/1.1" 200 -

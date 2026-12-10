@@ -122,6 +122,7 @@ cursor = connection.cursor()
 #     )
 # """)
 
+# cursor.execute("drop table tasks")
 
 print("here I am")
 

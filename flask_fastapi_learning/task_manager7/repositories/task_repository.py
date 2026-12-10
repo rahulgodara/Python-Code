@@ -48,16 +48,17 @@ def row_to_task(row):
     return {
         "id": row[0],
         "title": row[1],
-        "status": row[2]
+        "status": row[2],
+        "user_id": row[3]
     }
 
-def create_task(title, status):
+def create_task(title, status, user_id):
     connection = get_db_connection()
     try:
         cursor = connection.cursor()
         cursor.execute(
-            "insert into tasks (title, status) values(?,?)",
-            (title, status)
+            "insert into tasks (title, status, user_id) values(?,?,?)",
+            (title, status, user_id)
         )
         task_id = cursor.lastrowid
         
@@ -74,7 +75,8 @@ def create_task(title, status):
         return {
             "id": task_id,
             "title":title,
-            "status":status
+            "status":status,
+            "user_id":user_id
         }
     except Exception:
         logger.exception("Error while creating task")
@@ -83,38 +85,14 @@ def create_task(title, status):
     finally:
         connection.close()
 
-# def update_task_by_id(task_id, title, status):
-#     connection = get_db_connection()
-#     try:
-#         cursor = connection.cursor()
-#         cursor.execute(
-#             "SELECT id FROM tasks where id=?",
-#             (task_id,)
-#         )
-#         task = cursor.fetchone()
-#         if task is None:
-#             return None
-                
-#         cursor.execute(
-#             "update tasks set title=?, status=? where id=?",
-#             (title, status, task_id)
-#         )
-#         connection.commit()
-#         return {
-#             "id": task_id,
-#             "title":title,
-#             "status":status
-#         }
-#     finally:
-#         connection.close()
 
-def patch_task_by_id(task_id, title, status):
+def update_task_by_id(task_id, title, status, user_id):
     connection = get_db_connection()
     try:
         cursor = connection.cursor()
         cursor.execute(
-            "SELECT * FROM tasks where id=?",
-            (task_id,)
+            "SELECT * FROM tasks where id=? and user_id=?",
+            (task_id,user_id)
         )
         task = cursor.fetchone()
         if task is None:
@@ -129,8 +107,8 @@ def patch_task_by_id(task_id, title, status):
             status = old_status
 
         cursor.execute(
-            "update tasks set title=?, status=? where id=?",
-            (title, status, task_id)
+            "update tasks set title=?, status=? where id=? and user_id=?",
+            (title, status, task_id, user_id)
         )
 
         if old_status != status:
@@ -152,13 +130,13 @@ def patch_task_by_id(task_id, title, status):
     finally:
         connection.close()
 
-def delete_task_by_id(task_id):
+def delete_task_by_id(task_id, user_id):
     connection = get_db_connection()
     try:
         cursor = connection.cursor()
         cursor.execute(
-            "DELETE FROM tasks WHERE id=? RETURNING *",
-            (task_id,)
+            "DELETE FROM tasks WHERE id=? and user_id=? RETURNING *",
+            (task_id, user_id)
         )
         task = cursor.fetchone()
         if task is None:
@@ -171,57 +149,18 @@ def delete_task_by_id(task_id):
             "title": task[1],
             "status": task[2]
         }
-
     finally:
         connection.close()
 
-# def update_task_with_history(task_id, new_status):
-#     connection = get_db_connection()
-#     try:
-#         cursor = connection.cursor()
 
-#         cursor.execute(
-#             "select status from tasks where id=?",
-#             (task_id,)
-#         )
-#         task = cursor.fetchone()
-
-#         # Check whether task exists
-#         if task is None:
-#             return None
-
-#         old_status = task[0]
-
-#         if old_status == new_status:
-#             return True
-
-#         cursor.execute(
-#             "UPDATE tasks SET status=? WHERE id=?",
-#             (new_status, task_id)
-#         )
-
-#         cursor.execute(
-#             "INSERT INTO task_history (task_id, old_status, new_status) VALUES (?, ?, ?)",
-#             (task_id, old_status, new_status)
-#         )
-        
-#         connection.commit()
-
-#         return True
-#     except Exception:
-#         connection.rollback()
-#         raise
-#     finally:
-#         connection.close()
-
-def get_task_history_repo(task_id):
+def get_task_history_repo(task_id, user_id):
     connection = get_db_connection()
     try:
         cursor = connection.cursor()
         cursor.execute(
             "SELECT t.id, t.title, t.status, h.id AS history_id, h.old_status, h.new_status " \
-            "FROM tasks t LEFT JOIN task_history h ON t.id = h.task_id WHERE t.id = ? ORDER BY h.id ",
-            (task_id,)
+            "FROM tasks t LEFT JOIN task_history h ON t.id = h.task_id WHERE t.id = ? and t.user_id = ? ORDER BY h.id ",
+            (task_id,user_id)
         )
         rows = cursor.fetchall()
 
@@ -245,5 +184,42 @@ def get_task_history_repo(task_id):
             "status": row[2],
             "history": history
         }
+    finally:
+        connection.close()
+
+def get_all_tasks_for_user(user_id):
+    connection = get_db_connection()
+
+    try:
+        cursor = connection.execute(
+            "SELECT * FROM tasks WHERE user_id = ?",
+            (user_id,)
+        )
+
+        return [row_to_task(row) for row in cursor.fetchall()]
+
+    finally:
+        connection.close()
+
+
+def get_task_by_id_for_user(task_id, user_id):
+    connection = get_db_connection()
+
+    try:
+        cursor = connection.execute(
+            """
+            SELECT * FROM tasks
+            WHERE id = ? AND user_id = ?
+            """,
+            (task_id, user_id)
+        )
+
+        row = cursor.fetchone()
+
+        if row is None:
+            raise TaskNotFoundError("Task not found")
+
+        return row_to_task(row)
+
     finally:
         connection.close()

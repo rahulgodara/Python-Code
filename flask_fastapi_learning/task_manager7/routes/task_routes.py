@@ -1,23 +1,26 @@
 from flask import Blueprint, request, abort
 import sqlite3
-from repositories.task_repository import get_task_by_id, get_all_tasks
-from services.task_service import create_task_service, update_task_service, delete_task_service, get_task_history_service
-from flask_jwt_extended import jwt_required
+from services.task_service import (
+    create_task_service, update_task_service, delete_task_service, get_task_history_service,
+    get_task_for_user_service, get_tasks_for_user_service)
+from flask_jwt_extended import jwt_required, get_jwt_identity
 
 task_bp = Blueprint("tasks", __name__)
 
 @task_bp.route("/tasks",methods=["GET"])
 @jwt_required()
 def get_tasks():
-    tasks = get_all_tasks()
+    user_id = int(get_jwt_identity())
+    tasks = get_tasks_for_user_service(user_id)
     return {
         "tasks": tasks
-    }
+    }, 200
 
 @task_bp.route("/tasks/<int:task_id>", methods=["GET"])
 @jwt_required()
 def get_task(task_id):
-    task = get_task_by_id(task_id)
+    user_id = int(get_jwt_identity())
+    task = get_task_for_user_service(task_id, user_id)
 
     if task is None:
         abort(404)
@@ -44,8 +47,10 @@ def create_task():
         return {"error":"Title is invalid"}, 400
     title = title.strip()
     
+    user_id = int(get_jwt_identity())
+
     try:
-        new_task = create_task_service(title)
+        new_task = create_task_service(title, user_id)
     except sqlite3.Error:
         return {
             "error": "Unable to create task due to a database error"
@@ -59,6 +64,7 @@ def create_task():
 @task_bp.route("/tasks/<int:task_id>", methods=["PUT"])
 @jwt_required()
 def update_task(task_id):
+    user_id = int(get_jwt_identity())
     data = request.get_json(silent=True)
     
     if data is None:
@@ -82,7 +88,7 @@ def update_task(task_id):
         return {"error": "Status is not valid"}, 400
     
     try:
-        task = update_task_service(task_id, title, status)
+        task = update_task_service(task_id, title, status, user_id)
     except ValueError as e:
         return {
             "message": str(e)
@@ -99,6 +105,7 @@ def update_task(task_id):
 @task_bp.route("/tasks/<int:task_id>", methods=["PATCH"])
 @jwt_required()
 def patch_task(task_id):
+    user_id = int(get_jwt_identity())
     data = request.get_json(silent=True)
     
     if data is None:
@@ -132,7 +139,7 @@ def patch_task(task_id):
         status = None
 
     try:
-        task = update_task_service(task_id, title, status)
+        task = update_task_service(task_id, title, status, user_id)
     except ValueError as e:
         return {
             "message": str(e)
@@ -149,7 +156,8 @@ def patch_task(task_id):
 @task_bp.route("/tasks/<int:task_id>", methods=["DELETE"])
 @jwt_required()
 def delete_task(task_id):
-    deleted_task = delete_task_service(task_id)
+    user_id = int(get_jwt_identity())
+    deleted_task = delete_task_service(task_id, user_id)
     if deleted_task is None:
         abort(404)
 
@@ -162,7 +170,8 @@ def delete_task(task_id):
 @task_bp.route("/tasks/<int:task_id>/history", methods=["GET"])
 @jwt_required()
 def get_task_history(task_id):
-    result = get_task_history_service(task_id)
+    user_id = int(get_jwt_identity())
+    result = get_task_history_service(task_id, user_id)
     if result is None:
         abort(404)
 

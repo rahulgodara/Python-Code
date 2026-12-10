@@ -9,11 +9,13 @@ def client(tmp_path):
     connection = sqlite3.connect(test_db)
     
     connection.execute("""
-        CREATE TABLE tasks (
+        CREATE TABLE IF NOT EXISTS tasks (
             id INTEGER PRIMARY KEY AUTOINCREMENT,
             title TEXT NOT NULL,
-            status TEXT NOT NULL
-        )
+            status TEXT NOT NULL,
+            user_id INTEGER NOT NULL,
+            FOREIGN KEY (user_id) REFERENCES users(id)
+        );
     """)
 
     connection.execute("""

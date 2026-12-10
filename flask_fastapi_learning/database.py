@@ -2,30 +2,42 @@ import sqlite3
 connection = sqlite3.connect("tasks.db")
 
 cursor = connection.cursor()
+# cursor.execute(
+#     """
+#     CREATE Table if not exists tasks (
+#         id INTEGER PRIMARY KEY AUTOINCREMENT,
+#         title TEXT NOT NULL,
+#         status TEXT NOT NULL
+#     )
+# """
+# )
+
 cursor.execute(
     """
-    CREATE Table if not exists tasks (
+    CREATE TABLE IF NOT EXISTS tasks (
         id INTEGER PRIMARY KEY AUTOINCREMENT,
         title TEXT NOT NULL,
-        status TEXT NOT NULL
-    )
-"""
+        status TEXT NOT NULL,
+        user_id INTEGER NOT NULL,
+        FOREIGN KEY (user_id) REFERENCES users(id)
+    );
+    """
 )
 
 cursor.execute(
     """
-    INSERT INTO tasks (title, status)
-    VALUES (?, ?)
+    INSERT INTO tasks (title, status, user_id)
+    VALUES (?, ?, ?)
     """,
-    ("Learn Flask", "pending")
+    ("Learn Flask", "pending", 1)
 )
 
 cursor.execute(
     """
-    INSERT INTO tasks (title, status)
-    VALUES (?, ?)
+    INSERT INTO tasks (title, status, user_id)
+    VALUES (?, ?, ?)
     """,
-    ("Learn FastAPI", "completed")
+    ("Learn FastAPI", "completed", 2)
 )
 
 cursor.execute("SELECT * FROM tasks")

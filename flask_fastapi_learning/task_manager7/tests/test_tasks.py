@@ -1,7 +1,7 @@
 import pytest
 import routes.task_routes as task_routes
 from unittest.mock import patch
-from repositories.task_repository import get_task_history_repo, row_to_task, patch_task_by_id, create_task, get_all_tasks
+from repositories.task_repository import get_task_history_repo, row_to_task, update_task_by_id, create_task, get_all_tasks
 from tm_database import get_db_connection
 import sqlite3
 
@@ -391,7 +391,7 @@ def test_row_to_task_with_none():
     assert result is None
 
 def test_patch_task_by_id_nonexistent(client):
-    result = patch_task_by_id(99999, "New title", "pending")
+    result = update_task_by_id(99999, "New title", "pending")
     assert result is None
 
 
